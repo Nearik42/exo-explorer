@@ -1,0 +1,300 @@
+@import "tailwindcss";
+
+@theme {
+  --color-space-bg: #0a0a1a;
+  --color-space-surface: #12122a;
+  --color-space-surface-light: #1a1a3e;
+  --color-space-accent: #6366f1;
+  --color-space-cyan: #22d3ee;
+  --color-space-text: #e2e8f0;
+  --color-space-text-dim: #94a3b8;
+  --color-space-danger: #ef4444;
+  --color-space-success: #22c55e;
+  --color-space-border: #1e293b;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+
+  /* ExoLife theme tokens — token
+     variants of the same @theme system, not a parallel design system. Default
+     values below are the ocean theme's; [data-theme="ocean"|"cosmic"] below
+     override them for the scope they wrap. */
+  /* bg-primary carries alpha (WP 3.2) so the global starfield (body::before in
+     this file) shows through the full-page theme backdrop; bg-secondary/
+     tertiary stay solid since those are card/surface backgrounds needing full
+     text-contrast opacity. */
+  --color-life-bg-primary: rgba(10, 22, 40, 0.9);
+  --color-life-bg-secondary: #0f2847;
+  --color-life-bg-tertiary: #132e4a;
+  --color-life-accent-primary: #0d9488;
+  --color-life-accent-secondary: #f59e0b;
+  --color-life-text-primary: #e0f2fe;
+  --color-life-text-secondary: #94a3b8;
+  --color-life-border: rgba(0, 245, 212, 0.2);
+
+  /* Fixed brand accents used for biochemistry/compatibility color-coding —
+     not theme-scoped, same value regardless of ocean/cosmic. */
+  --color-life-accent-teal: #00f5d4;
+  --color-life-accent-magenta: #ff006e;
+
+  /* Theme-varying "bright" accent — was previously computed in JS as
+     `theme === "ocean" ? "#00f5d4" : "#ff006e"` across several components.
+     Distinct from --color-life-accent-primary (whose ocean value is #0d9488,
+     not #00f5d4) — kept separate to preserve the exact existing colors. */
+  --color-life-accent-bright: #00f5d4;
+}
+
+/* ExoLife theme variants — non-color composite tokens (shadows, gradients)
+   referenced via Tailwind arbitrary values, e.g. shadow-[var(--life-glow)]. */
+[data-theme="ocean"] {
+  --color-life-bg-primary: rgba(10, 22, 40, 0.9);
+  --color-life-bg-secondary: #0f2847;
+  --color-life-bg-tertiary: #132e4a;
+  --color-life-accent-primary: #0d9488;
+  --color-life-accent-secondary: #f59e0b;
+  --color-life-text-primary: #e0f2fe;
+  --color-life-text-secondary: #94a3b8;
+  --color-life-border: rgba(0, 245, 212, 0.2);
+  --life-glow: 0 0 20px rgba(13, 148, 136, 0.3);
+  --life-glow-strong: 0 0 40px rgba(13, 148, 136, 0.5);
+  --life-gradient-hero: linear-gradient(180deg, #0a1628 0%, #0d3b66 50%, #1a535c 100%);
+  --life-gradient-card: linear-gradient(135deg, #0f2847 0%, #1a535c 100%);
+  --color-life-accent-bright: #00f5d4;
+}
+
+[data-theme="cosmic"] {
+  --color-life-bg-primary: rgba(13, 2, 33, 0.9);
+  --color-life-bg-secondary: #1a0533;
+  --color-life-bg-tertiary: #2d0a4e;
+  --color-life-accent-primary: #ff006e;
+  --color-life-accent-secondary: #ffbe0b;
+  --color-life-text-primary: #f0e6ff;
+  --color-life-text-secondary: #a78bfa;
+  --color-life-border: rgba(255, 0, 110, 0.2);
+  --life-glow: 0 0 20px rgba(255, 0, 110, 0.3);
+  --life-glow-strong: 0 0 40px rgba(255, 0, 110, 0.5);
+  --life-gradient-hero: linear-gradient(180deg, #0d0221 0%, #2d0a4e 50%, #451952 100%);
+  --life-gradient-card: linear-gradient(135deg, #1a0533 0%, #451952 100%);
+  --color-life-accent-bright: #ff006e;
+}
+
+/* Star field background */
+body {
+  background-color: var(--color-space-bg);
+  color: var(--color-space-text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Subtle star-like dots */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(
+      2px 2px at 20px 30px,
+      rgba(255, 255, 255, 0.15),
+      transparent
+    ),
+    radial-gradient(
+      2px 2px at 40px 70px,
+      rgba(255, 255, 255, 0.1),
+      transparent
+    ),
+    radial-gradient(
+      1px 1px at 90px 40px,
+      rgba(255, 255, 255, 0.15),
+      transparent
+    ),
+    radial-gradient(
+      1px 1px at 130px 80px,
+      rgba(255, 255, 255, 0.1),
+      transparent
+    ),
+    radial-gradient(
+      1.5px 1.5px at 160px 30px,
+      rgba(255, 255, 255, 0.12),
+      transparent
+    );
+  background-size: 200px 100px;
+  pointer-events: none;
+  z-index: 0;
+  animation: twinkle 8s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  0% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Planet orb base */
+.planet-orb {
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 0 0 20px var(--planet-glow, rgba(99, 102, 241, 0.4)),
+    inset -8px -4px 12px rgba(0, 0, 0, 0.5);
+  background: radial-gradient(
+    circle at 30% 30%,
+    var(--planet-highlight, #93c5fd),
+    var(--planet-color, #3b82f6),
+    var(--planet-shadow, #1e3a5f)
+  );
+  animation: planet-rotate 20s linear infinite;
+}
+
+@keyframes planet-rotate {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Enhanced planet orb animations */
+@keyframes planet-gradient-shift {
+  0% {
+    background-position: 100% 100%, 0% 50%;
+  }
+  100% {
+    background-position: 100% 100%, 100% 50%;
+  }
+}
+
+@keyframes planet-pulse {
+  0%,
+  100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.3);
+  }
+}
+
+.planet-orb-enhanced {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.planet-orb-enhanced:hover {
+  transform: scale(1.1);
+  filter: brightness(1.15);
+}
+
+.planet-orb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 30px var(--planet-glow, rgba(99, 102, 241, 0.6)),
+    0 0 60px var(--planet-glow, rgba(99, 102, 241, 0.2)),
+    inset -8px -4px 12px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+/* Planet type variants */
+.planet-hot-jupiter {
+  --planet-color: #f97316;
+  --planet-highlight: #fbbf24;
+  --planet-shadow: #7c2d12;
+  --planet-glow: rgba(249, 115, 22, 0.4);
+}
+
+.planet-gas-giant {
+  --planet-color: #d97706;
+  --planet-highlight: #fcd34d;
+  --planet-shadow: #78350f;
+  --planet-glow: rgba(217, 119, 6, 0.4);
+}
+
+.planet-neptune-like {
+  --planet-color: #3b82f6;
+  --planet-highlight: #93c5fd;
+  --planet-shadow: #1e3a5f;
+  --planet-glow: rgba(59, 130, 246, 0.4);
+}
+
+.planet-super-earth {
+  --planet-color: #22c55e;
+  --planet-highlight: #86efac;
+  --planet-shadow: #14532d;
+  --planet-glow: rgba(34, 197, 94, 0.4);
+}
+
+.planet-earth-like {
+  --planet-color: #06b6d4;
+  --planet-highlight: #67e8f9;
+  --planet-shadow: #164e63;
+  --planet-glow: rgba(6, 182, 212, 0.4);
+}
+
+.planet-sub-earth {
+  --planet-color: #a78bfa;
+  --planet-highlight: #c4b5fd;
+  --planet-shadow: #3b0764;
+  --planet-glow: rgba(167, 139, 250, 0.4);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-space-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-space-surface-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-space-accent);
+}
+
+/* Slider */
+.slider-cyan {
+  background: linear-gradient(to right, #1e293b, #1e293b);
+}
+.slider-cyan::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #22d3ee;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.5);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+.slider-cyan::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #22d3ee;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.5);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Shimmer animation */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+.animate-shimmer {
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+/* Recharts custom */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: #1e293b;
+}
+
+.recharts-text {
+  fill: #94a3b8;
+  font-size: 12px;
+}

@@ -1,0 +1,24 @@
+node_modules/
+.next/
+*.log
+next-env.d.ts
+public/data/planets-cache.json
+.venv/
+data/aliens.db
+data/aliens/
+
+# Environment
+.env
+.env.local
+.env.*.local
+public/eval-gallery.html
+public/eval-images/
+
+# Social-content side project, kept outside this repository.
+social-assets/
+
+# Generated artifacts
+data/eval/
+data/*.db-shm
+data/*.db-wal
+*.tsbuildinfo

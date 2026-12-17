@@ -1,0 +1,393 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`environment-engine characterization — parity across the 4A.2 refactor > enceladus: matches known-good field values 1`] = `
+{
+  "atmosphere": [
+    "water vapor",
+    "CO2",
+    "ammonia",
+  ],
+  "atmosphereSource": "estimated",
+  "bodyFluidType": "ammonia-water antifreeze mixture — prevents freezing at cryogenic temperatures, viscous and slow-flowing",
+  "breathingMethod": "absorbs dissolved chemicals directly through gill-like membranes — no atmospheric breathing needed",
+  "daysideTemp": null,
+  "environmentDescription": "Enceladus harbors a tiny subsurface ocean between its rocky core and ice shell. At just 0.011g, the water barely settles — it behaves more like a floating sphere than an ocean. Hydrothermal vents on the seafloor inject minerals and heat. The ocean is pressurized, alkaline (pH ~11-12), and rich in dissolved hydrogen and silica.",
+  "extremePhenomena": [
+    {
+      "cause": "Tidal heating from Saturn keeps the ocean liquid; thin ice at the south pole lets pressurized vapor escape as towering geysers.",
+      "description": "The south polar 'tiger stripe' fractures eject water vapor and ice grains at roughly 1,400 km/h, venting the subsurface ocean directly into space.",
+      "id": "cryovolcanism",
+      "label": "Cryovolcanism",
+      "promptHint": "towering white geysers erupting from parallel fractures in a bright icy surface, spraying ice crystals into black space",
+    },
+  ],
+  "gravity": 0.011,
+  "lightLevel": "none",
+  "maxCreatureSize": "colossal",
+  "medium": "liquid-water",
+  "metabolismRate": "very-slow",
+  "movementPhysics": "in low gravity water, buoyancy dominates — organisms drift and glide with minimal effort, using gentle undulations or cilia. Swimming is effortless but slow due to cold-slowed muscles",
+  "nightsideTemp": null,
+  "physicsDescription": "Gravity: 0.011g. At -135°C (~138K), metabolism runs ~50× slower than Earth life. Movements are glacially slow but deliberate. With near-zero gravity (0.011g), organisms face almost no structural limits — a creature could span 50+ meters, limited only by nutrient availability.",
+  "pressureAtm": 0.5,
+  "radiationLevel": "moderate",
+  "scaleReference": "With near-zero gravity (0.011g), organisms face almost no structural limits — a creature could span 50+ meters, limited only by nutrient availability",
+  "structuralPhysics": "near-weightless 3D-symmetric forms with no preferred up/down, gossamer-thin membranes and filaments, fractal branching",
+  "surfaceTempK": [
+    75,
+    200,
+  ],
+  "terminatorTemp": null,
+  "tidalLockingInfo": null,
+  "tidallyLocked": false,
+}
+`;
+
+exports[`environment-engine characterization — parity across the 4A.2 refactor > europa: matches known-good field values 1`] = `
+{
+  "atmosphere": [
+    "trace O2",
+  ],
+  "atmosphereSource": "estimated",
+  "bodyFluidType": "ammonia-water antifreeze mixture — prevents freezing at cryogenic temperatures, viscous and slow-flowing",
+  "breathingMethod": "absorbs dissolved chemicals directly through gill-like membranes — no atmospheric breathing needed",
+  "daysideTemp": null,
+  "environmentDescription": "The subsurface ocean of Europa lies beneath 15-25 km of solid ice. It is pitch black, near-freezing at about -173°C (100K), and pressurized to ~1.5 atm. Hydrothermal vents on the rocky ocean floor provide the only energy and warmth — creating oases of relative heat (up to ~77°C (350K) at the vent mouth) surrounded by near-frozen water. Jupiter looms invisibly above the ice ceiling.",
+  "extremePhenomena": [
+    {
+      "cause": "Tidal heating from the parent planet keeps an ocean liquid beneath the ice, and fractures let pressurized vapor escape as geysers.",
+      "description": "Plumes of water vapor and ice erupt through fractures in the icy shell, venting material from the subsurface ocean into space.",
+      "id": "cryovolcanism",
+      "label": "Cryovolcanism",
+      "promptHint": "towering geysers of ice crystals and water vapor erupting from cracks in a frozen icy surface",
+    },
+  ],
+  "gravity": 0.134,
+  "lightLevel": "none",
+  "maxCreatureSize": "colossal",
+  "medium": "liquid-water",
+  "metabolismRate": "very-slow",
+  "movementPhysics": "in low gravity water, buoyancy dominates — organisms drift and glide with minimal effort, using gentle undulations or cilia. Swimming is effortless but slow due to cold-slowed muscles",
+  "nightsideTemp": null,
+  "physicsDescription": "Gravity: 0.134g. At -173°C (~100K), metabolism runs ~50× slower than Earth life. Movements are glacially slow but deliberate. At 0.134g, gravity barely constrains form — organisms can grow to 15-30 meters, with delicate structures impossible on Earth.",
+  "pressureAtm": 1.5,
+  "radiationLevel": "extreme",
+  "scaleReference": "At 0.134g, gravity barely constrains form — organisms can grow to 15-30 meters, with delicate structures impossible on Earth",
+  "structuralPhysics": "delicate branching structures, thin translucent membranes, elaborate feathery appendages — like deep-sea glass sponges but far more intricate",
+  "surfaceTempK": [
+    90,
+    110,
+  ],
+  "terminatorTemp": null,
+  "tidalLockingInfo": null,
+  "tidallyLocked": false,
+}
+`;
+
+exports[`environment-engine characterization — parity across the 4A.2 refactor > ganymede: matches known-good field values 1`] = `
+{
+  "atmosphere": [
+    "trace O2",
+  ],
+  "atmosphereSource": "estimated",
+  "bodyFluidType": "ammonia-water antifreeze mixture — prevents freezing at cryogenic temperatures, viscous and slow-flowing",
+  "breathingMethod": "absorbs dissolved chemicals directly through gill-like membranes — no atmospheric breathing needed",
+  "daysideTemp": null,
+  "environmentDescription": "Ganymede, Jupiter's largest moon and the biggest in the solar system, harbors a subsurface ocean sandwiched between ice layers roughly 100 km below the surface. Uniquely among moons, it generates its own magnetosphere, creating faint auroral bands on the ice above. The ocean is pitch black, cold, and under enormous pressure from the ice shell above.",
+  "extremePhenomena": [
+    {
+      "cause": "Tidal heating from the parent planet keeps an ocean liquid beneath the ice, and fractures let pressurized vapor escape as geysers.",
+      "description": "Plumes of water vapor and ice erupt through fractures in the icy shell, venting material from the subsurface ocean into space.",
+      "id": "cryovolcanism",
+      "label": "Cryovolcanism",
+      "promptHint": "towering geysers of ice crystals and water vapor erupting from cracks in a frozen icy surface",
+    },
+  ],
+  "gravity": 0.146,
+  "lightLevel": "none",
+  "maxCreatureSize": "colossal",
+  "medium": "liquid-water",
+  "metabolismRate": "very-slow",
+  "movementPhysics": "in low gravity water, buoyancy dominates — organisms drift and glide with minimal effort, using gentle undulations or cilia. Swimming is effortless but slow due to cold-slowed muscles",
+  "nightsideTemp": null,
+  "physicsDescription": "Gravity: 0.146g. At -162°C (~111K), metabolism runs ~50× slower than Earth life. Movements are glacially slow but deliberate. At 0.146g, gravity barely constrains form — organisms can grow to 15-30 meters, with delicate structures impossible on Earth.",
+  "pressureAtm": 0.8,
+  "radiationLevel": "moderate",
+  "scaleReference": "At 0.146g, gravity barely constrains form — organisms can grow to 15-30 meters, with delicate structures impossible on Earth",
+  "structuralPhysics": "delicate branching structures, thin translucent membranes, elaborate feathery appendages — like deep-sea glass sponges but far more intricate",
+  "surfaceTempK": [
+    70,
+    152,
+  ],
+  "terminatorTemp": null,
+  "tidalLockingInfo": null,
+  "tidallyLocked": false,
+}
+`;
+
+exports[`environment-engine characterization — parity across the 4A.2 refactor > k2-18b: matches known-good field values 1`] = `
+{
+  "atmosphere": [
+    "CH4",
+    "CO2",
+    "DMS",
+    "H2O",
+  ],
+  "atmosphereSource": "jwst-measured",
+  "bodyFluidType": "liquid water — the universal solvent, enabling fast chemistry and complex molecular interactions",
+  "breathingMethod": "absorbs dissolved chemicals directly through gill-like membranes — no atmospheric breathing needed",
+  "daysideTemp": 385,
+  "environmentDescription": "K2-18b is a Hycean world — a hydrogen-rich atmosphere pressing down on a deep global ocean with no land in sight. The thick atmosphere filters starlight into a dim reddish haze. JWST detected CO₂, CH₄, and possibly dimethyl sulfide (DMS), a gas produced by marine life on Earth. Pressure at the ocean surface may exceed 100 atm. This world is tidally locked — one face permanently points toward its red dwarf, the other faces eternal darkness. Dayside: ~112°C (385K), permanently illuminated. Nightside: ~-135°C (138K), permanently dark and frozen. Terminator zone: -53°C to 2°C — the ring between day and night where conditions are most moderate and life is most likely.",
+  "extremePhenomena": [
+    {
+      "cause": "Close-orbiting planets around active M-dwarf stars are regularly bathed in flare radiation many times stronger than Earth receives from the Sun.",
+      "description": "The host star periodically erupts in violent flares far more powerful than anything the Sun produces, blasting the planet with X-rays and charged particles.",
+      "id": "superflares",
+      "label": "Stellar Superflares",
+      "promptHint": "a violent red stellar flare erupting across the sky, radiation streaking through the upper atmosphere",
+    },
+  ],
+  "gravity": 2.6,
+  "lightLevel": "dim",
+  "maxCreatureSize": "small",
+  "medium": "liquid-water",
+  "metabolismRate": "moderate",
+  "movementPhysics": "aquatic movement similar to Earth oceans — swimming, jetting, tentacle propulsion. Gravity is offset by buoyancy",
+  "nightsideTemp": 138,
+  "physicsDescription": "Gravity: 2.6g. At 2°C (~275K), Earth-like metabolic rates are possible. Active, responsive organisms. At 2.6g, higher than Earth — organisms tend smaller and more compact, max ~1 meter.",
+  "pressureAtm": 100,
+  "radiationLevel": "moderate",
+  "scaleReference": "At 2.6g, higher than Earth — organisms tend smaller and more compact, max ~1 meter",
+  "structuralPhysics": "Earth-like structural requirements, needs skeleton or exoskeleton for support, compact efficient body plans",
+  "surfaceTempK": [
+    250,
+    300,
+  ],
+  "terminatorTemp": [
+    220,
+    275,
+  ],
+  "tidalLockingInfo": "This world is tidally locked — one face permanently points toward its red dwarf, the other faces eternal darkness. Dayside: ~112°C (385K), permanently illuminated. Nightside: ~-135°C (138K), permanently dark and frozen. Terminator zone: -53°C to 2°C — the ring between day and night where conditions are most moderate and life is most likely.",
+  "tidallyLocked": true,
+}
+`;
+
+exports[`environment-engine characterization — parity across the 4A.2 refactor > kepler-442b: matches known-good field values 1`] = `
+{
+  "atmosphere": [
+    "nitrogen",
+    "CO2",
+    "water vapor",
+    "O2",
+  ],
+  "atmosphereSource": "estimated",
+  "bodyFluidType": "liquid water — the universal solvent, enabling fast chemistry and complex molecular interactions",
+  "breathingMethod": "absorbs dissolved chemicals directly through gill-like membranes — no atmospheric breathing needed",
+  "daysideTemp": null,
+  "environmentDescription": "Kepler-442b is a super-Earth bathed in warm amber light from its K-type star. With 73% of Earth's stellar flux and likely surface oceans, it represents one of the most Earth-like environments ever discovered. The slightly higher gravity (1.3g) means organisms would evolve stockier and more compact than on Earth.",
+  "extremePhenomena": [],
+  "gravity": 1.3,
+  "lightLevel": "moderate",
+  "maxCreatureSize": "small",
+  "medium": "liquid-water",
+  "metabolismRate": "moderate",
+  "movementPhysics": "aquatic movement similar to Earth oceans — swimming, jetting, tentacle propulsion. Gravity is offset by buoyancy",
+  "nightsideTemp": null,
+  "physicsDescription": "Gravity: 1.3g. At -13°C (~260K), Earth-like metabolic rates are possible. Active, responsive organisms. At 1.3g, higher than Earth — organisms tend smaller and more compact, max ~1 meter.",
+  "pressureAtm": 1.5,
+  "radiationLevel": "moderate",
+  "scaleReference": "At 1.3g, higher than Earth — organisms tend smaller and more compact, max ~1 meter",
+  "structuralPhysics": "Earth-like structural requirements, needs skeleton or exoskeleton for support, compact efficient body plans",
+  "surfaceTempK": [
+    230,
+    290,
+  ],
+  "terminatorTemp": null,
+  "tidalLockingInfo": null,
+  "tidallyLocked": false,
+}
+`;
+
+exports[`environment-engine characterization — parity across the 4A.2 refactor > mars: matches known-good field values 1`] = `
+{
+  "atmosphere": [
+    "CO2 95%",
+    "nitrogen 2.7%",
+    "argon 1.6%",
+  ],
+  "atmosphereSource": "estimated",
+  "bodyFluidType": "glycerol-water antifreeze — biological cryoprotectant similar to Arctic fish on Earth",
+  "breathingMethod": "processes CO2 from atmosphere, possibly releasing methane or O2 as waste",
+  "daysideTemp": null,
+  "environmentDescription": "Mars is a cold desert world with a thin CO2 atmosphere at 0.6% of Earth's pressure. Surface temperatures swing wildly from -143°C to 35°C. The rusty red landscape features deep canyons, ancient riverbeds, and polar ice caps. Subsurface water ice exists in many regions. With no magnetosphere, the surface is bathed in UV and cosmic radiation.",
+  "extremePhenomena": [
+    {
+      "cause": "A thin atmosphere with fine surface dust and seasonal temperature swings drives winds strong enough to loft planet-encircling dust storms.",
+      "description": "Fine dust lofted by wind can engulf the entire planet for weeks or months, blotting out the sun and reshaping the surface.",
+      "id": "dust-storms",
+      "label": "Planet-Scale Dust Storms",
+      "promptHint": "a vast ochre dust storm swallowing the horizon under a dimmed, hazy sky",
+    },
+  ],
+  "gravity": 0.38,
+  "lightLevel": "moderate",
+  "maxCreatureSize": "large",
+  "medium": "thin-atmosphere",
+  "metabolismRate": "slow",
+  "movementPhysics": "on a thin-atmosphere world, movement is terrestrial — walking, crawling, burrowing. No atmospheric buoyancy assistance. Dust devils and wind gusts can be hazardous",
+  "nightsideTemp": null,
+  "physicsDescription": "Gravity: 0.38g. At -54°C (~219K), metabolism is sluggish but functional. Comparable to Arctic deep-sea life on Earth. At 0.38g, organisms can reach 5-10 meters — larger than most Earth life but still gravity-constrained.",
+  "pressureAtm": 0.006,
+  "radiationLevel": "high",
+  "scaleReference": "At 0.38g, organisms can reach 5-10 meters — larger than most Earth life but still gravity-constrained",
+  "structuralPhysics": "moderately robust but still lighter than Earth equivalents, can support broad flat structures and long thin limbs",
+  "surfaceTempK": [
+    130,
+    308,
+  ],
+  "terminatorTemp": null,
+  "tidalLockingInfo": null,
+  "tidallyLocked": false,
+}
+`;
+
+exports[`environment-engine characterization — parity across the 4A.2 refactor > proxima-b: matches known-good field values 1`] = `
+{
+  "atmosphere": [
+    "unknown — possibly stripped by flares",
+  ],
+  "atmosphereSource": "estimated",
+  "bodyFluidType": "glycerol-water antifreeze — biological cryoprotectant similar to Arctic fish on Earth",
+  "breathingMethod": "absorbs chemicals from surrounding medium through permeable skin",
+  "daysideTemp": 322,
+  "environmentDescription": "Proxima Centauri b orbits the nearest star to our Sun at just 4.2 light-years. Its surface is bathed in deep red light from the dim M-dwarf star, which frequently erupts in violent superflares that may have stripped the atmosphere. If any atmosphere remains, the surface could harbor liquid water in the eternal twilight zone between the star-locked day and night sides. This world is tidally locked — one face permanently points toward its red dwarf, the other faces eternal darkness. Dayside: ~49°C (322K), permanently illuminated. Nightside: ~-158°C (115K), permanently dark and frozen. Terminator zone: -89°C to -43°C — the ring between day and night where conditions are most moderate and life is most likely.",
+  "extremePhenomena": [
+    {
+      "cause": "Proxima b orbits an active M5.5V flare star at just 0.05 AU, well within range of repeated high-energy flare events.",
+      "description": "Proxima Centauri frequently erupts in violent superflares far more powerful than the Sun's, which may have stripped much of the planet's atmosphere over its lifetime.",
+      "id": "superflares",
+      "label": "Stellar Superflares",
+      "promptHint": "a deep red dwarf star flaring brilliantly white against a dark sky, radiation washing over a thin, ruddy atmosphere",
+    },
+    {
+      "cause": "A thin atmosphere with fine surface dust and seasonal temperature swings drives winds strong enough to loft planet-encircling dust storms.",
+      "description": "Fine dust lofted by wind can engulf the entire planet for weeks or months, blotting out the sun and reshaping the surface.",
+      "id": "dust-storms",
+      "label": "Planet-Scale Dust Storms",
+      "promptHint": "a vast ochre dust storm swallowing the horizon under a dimmed, hazy sky",
+    },
+  ],
+  "gravity": 1.1,
+  "lightLevel": "dim",
+  "maxCreatureSize": "small",
+  "medium": "thin-atmosphere",
+  "metabolismRate": "slow",
+  "movementPhysics": "on a thin-atmosphere world, movement is terrestrial — walking, crawling, burrowing. No atmospheric buoyancy assistance. Dust devils and wind gusts can be hazardous",
+  "nightsideTemp": 115,
+  "physicsDescription": "Gravity: 1.1g. At -43°C (~230K), metabolism is sluggish but functional. Comparable to Arctic deep-sea life on Earth. At 1.1g, higher than Earth — organisms tend smaller and more compact, max ~1 meter.",
+  "pressureAtm": 0.8,
+  "radiationLevel": "extreme",
+  "scaleReference": "At 1.1g, higher than Earth — organisms tend smaller and more compact, max ~1 meter",
+  "structuralPhysics": "Earth-like structural requirements, needs skeleton or exoskeleton for support, compact efficient body plans",
+  "surfaceTempK": [
+    190,
+    270,
+  ],
+  "terminatorTemp": [
+    184,
+    230,
+  ],
+  "tidalLockingInfo": "This world is tidally locked — one face permanently points toward its red dwarf, the other faces eternal darkness. Dayside: ~49°C (322K), permanently illuminated. Nightside: ~-158°C (115K), permanently dark and frozen. Terminator zone: -89°C to -43°C — the ring between day and night where conditions are most moderate and life is most likely.",
+  "tidallyLocked": true,
+}
+`;
+
+exports[`environment-engine characterization — parity across the 4A.2 refactor > titan: matches known-good field values 1`] = `
+{
+  "atmosphere": [
+    "nitrogen 95%",
+    "methane 5%",
+    "hydrogen",
+    "ethane",
+  ],
+  "atmosphereSource": "estimated",
+  "bodyFluidType": "glycerol-water antifreeze — biological cryoprotectant similar to Arctic fish on Earth",
+  "breathingMethod": "filters nitrogen-rich atmosphere through respiratory organs, extracting trace reactive gases",
+  "daysideTemp": null,
+  "environmentDescription": "Titan's surface is a frozen alien landscape at -179°C (94K), shrouded in thick orange nitrogen-methane haze. Dark lakes and seas of liquid methane/ethane dot the surface — the only known stable surface liquids besides Earth. Hydrocarbon sand dunes stretch between the lakes. Saturn hangs in the sky, its rings faintly visible through the perpetual haze. Dim sunlight filters through but is ~100× weaker than Earth.",
+  "extremePhenomena": [
+    {
+      "cause": "Surface temperature below roughly 180 K keeps methane liquid, taking over water's role in the hydrological cycle.",
+      "description": "Methane condenses in the cold upper atmosphere and falls as rain, feeding rivers, lakes, and seas of liquid methane and ethane on the surface.",
+      "id": "methane-rain",
+      "label": "Methane Rain",
+      "promptHint": "orange methane rain falling through a hazy nitrogen sky onto dark hydrocarbon lakes",
+    },
+  ],
+  "gravity": 0.138,
+  "lightLevel": "dim",
+  "maxCreatureSize": "colossal",
+  "medium": "dense-atmosphere",
+  "metabolismRate": "near-frozen",
+  "movementPhysics": "in Titan's thick atmosphere at low gravity, flight and floating require 50× less effort than on Earth — even heavy organisms can become airborne with small gas bladders",
+  "nightsideTemp": null,
+  "physicsDescription": "Gravity: 0.138g. At -181°C (~92K), chemical reactions run ~500× slower than on Earth. A single metabolic cycle takes hours. Life exists in extreme slow-motion. At 0.138g, gravity barely constrains form — organisms can grow to 15-30 meters, with delicate structures impossible on Earth.",
+  "pressureAtm": 1.45,
+  "radiationLevel": "shielded",
+  "scaleReference": "At 0.138g, gravity barely constrains form — organisms can grow to 15-30 meters, with delicate structures impossible on Earth",
+  "structuralPhysics": "balloon-like gas-filled chambers, paper-thin wing membranes, floating forms with trailing tendrils",
+  "surfaceTempK": [
+    90,
+    94,
+  ],
+  "terminatorTemp": null,
+  "tidalLockingInfo": null,
+  "tidallyLocked": false,
+}
+`;
+
+exports[`environment-engine characterization — parity across the 4A.2 refactor > trappist-1e: matches known-good field values 1`] = `
+{
+  "atmosphere": [
+    "nitrogen",
+    "CO2",
+    "water vapor",
+  ],
+  "atmosphereSource": "estimated",
+  "bodyFluidType": "liquid water — the universal solvent, enabling fast chemistry and complex molecular interactions",
+  "breathingMethod": "absorbs dissolved chemicals directly through gill-like membranes — no atmospheric breathing needed",
+  "daysideTemp": 364,
+  "environmentDescription": "TRAPPIST-1e orbits a red dwarf star in the habitable zone, tidally locked with one face in permanent daylight and one in eternal night. The terminator zone between day and night sides offers stable temperatures. The star appears large and red-orange in the sky, and stellar flares periodically blast the surface with radiation. Liquid water likely exists on the surface. This world is tidally locked — one face permanently points toward its red dwarf, the other faces eternal darkness. Dayside: ~91°C (364K), permanently illuminated. Nightside: ~-143°C (130K), permanently dark and frozen. Terminator zone: -65°C to -13°C — the ring between day and night where conditions are most moderate and life is most likely.",
+  "extremePhenomena": [
+    {
+      "cause": "Close orbit (0.029 AU, 6.1-day period) around a flare-prone ultracool dwarf exposes the planet to repeated radiation storms.",
+      "description": "TRAPPIST-1, an active ultracool M8V dwarf, erupts in frequent flares that may have eroded the planet's atmosphere over billions of years.",
+      "id": "superflares",
+      "label": "Stellar Superflares",
+      "promptHint": "a dim red dwarf flaring violently in a twilight sky, radiation streaking across a thin atmosphere",
+    },
+  ],
+  "gravity": 0.93,
+  "lightLevel": "moderate",
+  "maxCreatureSize": "medium",
+  "medium": "liquid-water",
+  "metabolismRate": "moderate",
+  "movementPhysics": "aquatic movement similar to Earth oceans — swimming, jetting, tentacle propulsion. Gravity is offset by buoyancy",
+  "nightsideTemp": 130,
+  "physicsDescription": "Gravity: 0.93g. At -13°C (~260K), Earth-like metabolic rates are possible. Active, responsive organisms. At 0.93g, near Earth-like — organisms up to 2-5 meters, familiar body plans work.",
+  "pressureAtm": 1,
+  "radiationLevel": "high",
+  "scaleReference": "At 0.93g, near Earth-like — organisms up to 2-5 meters, familiar body plans work",
+  "structuralPhysics": "Earth-like structural requirements, needs skeleton or exoskeleton for support, compact efficient body plans",
+  "surfaceTempK": [
+    230,
+    290,
+  ],
+  "terminatorTemp": [
+    208,
+    260,
+  ],
+  "tidalLockingInfo": "This world is tidally locked — one face permanently points toward its red dwarf, the other faces eternal darkness. Dayside: ~91°C (364K), permanently illuminated. Nightside: ~-143°C (130K), permanently dark and frozen. Terminator zone: -65°C to -13°C — the ring between day and night where conditions are most moderate and life is most likely.",
+  "tidallyLocked": true,
+}
+`;

@@ -1,0 +1,75 @@
+{
+  "id": "trappist-1e",
+  "name": "TRAPPIST-1e",
+  "subtitle": "Earth-Sized World in the Habitable Zone",
+  "type": "exoplanet",
+  "parent": "TRAPPIST-1",
+  "theme": "ocean",
+  "conditions": {
+    "surfaceTemp": { "min": 200, "max": 280, "unit": "K" },
+    "pressure": { "value": 1.0, "unit": "atm" },
+    "gravity": { "value": 0.93, "unit": "g" },
+    "atmosphere": ["Unknown — JWST observations ongoing", "Possible: N2, CO2, H2O"],
+    "water": "possible",
+    "energySources": ["Stellar radiation (M-dwarf)", "Tidal heating (orbital resonance)", "Potential geothermal"]
+  },
+  "habitability": {
+    "score": 68,
+    "confidence": "low",
+    "factors": { "water": 65, "energy": 70, "chemistry": 55, "stability": 50 }
+  },
+  "biosignatures": {
+    "detected": [],
+    "theoretical": ["O2 + CH4 atmospheric disequilibrium", "O3 (ozone) UV absorption", "Phosphine", "Surface vegetation red edge"]
+  },
+  "speculativeBiology": {
+    "mostLikely": "If habitable, photosynthetic or chemosynthetic microbes adapted to M-dwarf stellar radiation",
+    "scenarios": [
+      {
+        "name": "Infrared Photosynthetic Life",
+        "description": "Photosynthetic organisms adapted to the red/infrared-dominated spectrum of the TRAPPIST-1 M-dwarf star.",
+        "expertDetail": "TRAPPIST-1 emits primarily in the near-infrared (peak ~1 μm). Photosynthetic life would need to utilize longer-wavelength photons than Earth plants. On Earth, anoxygenic phototrophs like Blastochloris viridis use bacteriochlorophyll b absorbing at 1,015 nm. TRAPPIST-1e receives ~66% of Earth's insolation, and if tidally locked, the substellar hemisphere could sustain permanent photosynthetic zones.",
+        "plausibility": 35,
+        "earthAnalog": "Anoxygenic phototrophs using bacteriochlorophyll b (near-IR absorption)",
+        "sources": ["Kiang et al. 2007, Astrobiology", "O'Malley-James & Kaltenegger 2017, Astrobiology"]
+      },
+      {
+        "name": "Tidally-Locked Terminator Biosphere",
+        "description": "Life concentrated along the terminator zone between the permanent day and night hemispheres.",
+        "expertDetail": "If TRAPPIST-1e is tidally locked (likely given its 6.1-day orbit at 0.029 AU), the substellar point may be too hot and the antistellar point frozen. Climate models (Turbet et al. 2018) show the terminator region could have temperate conditions with liquid water. Atmospheric circulation could create a habitable band where moderate temperatures, liquid water, and stellar light coexist.",
+        "plausibility": 40,
+        "earthAnalog": "Arctic/Antarctic twilight zone ecosystems with seasonal extremes",
+        "sources": ["Turbet et al. 2018, Astronomy & Astrophysics", "Sergeev et al. 2020, Astrophysical Journal"]
+      },
+      {
+        "name": "Subsurface Ocean World",
+        "description": "If the surface is frozen or atmosphere stripped by stellar flares, life may persist in a subsurface ocean.",
+        "expertDetail": "TRAPPIST-1 is an active M-dwarf with frequent flares that could erode TRAPPIST-1e's atmosphere over billions of years. If the surface becomes uninhabitable, tidal heating from the Laplace resonance chain could maintain a subsurface ocean beneath an ice shell, similar to Europa. The planet's density (5.65 g/cm³) suggests a rocky composition with ~5% water by mass.",
+        "plausibility": 30,
+        "earthAnalog": "Europa-like subsurface ocean ecosystem",
+        "sources": ["Grimm et al. 2018, Astronomy & Astrophysics", "Dong et al. 2018, PNAS"]
+      }
+    ]
+  },
+  "missions": [
+    {
+      "name": "JWST Atmospheric Characterization",
+      "agency": "NASA/ESA/CSA",
+      "status": "active",
+      "year": 2022,
+      "relevance": "Transmission spectroscopy observations to detect or constrain TRAPPIST-1e's atmosphere and search for biosignature gases"
+    },
+    {
+      "name": "Habitable Worlds Observatory",
+      "agency": "NASA",
+      "status": "planned",
+      "year": 2040,
+      "relevance": "Future flagship telescope designed to directly image Earth-like exoplanets and detect atmospheric biosignatures"
+    }
+  ],
+  "articles": [
+    "Gillon et al. — Seven Temperate Terrestrial Planets Around TRAPPIST-1",
+    "Turbet et al. — Modeling Climate Diversity on TRAPPIST-1 Planets",
+    "Lustig-Yaeger et al. — JWST Transmission Spectra of TRAPPIST-1e"
+  ]
+}

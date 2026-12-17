@@ -1,0 +1,14 @@
+[
+  {"world":"europa","complexity":"single-cell","biochemistry":"carbon","energy":"chemosynthesis","locomotion":"sessile","senses":"chemoreception"},
+  {"world":"europa","complexity":"colony","biochemistry":"silicon","energy":"thermal","locomotion":"swimming","senses":"echolocation"},
+  {"world":"europa","complexity":"complex","biochemistry":"carbon","energy":"chemosynthesis","locomotion":"crawling","senses":"electroreception"},
+  {"world":"titan","complexity":"single-cell","biochemistry":"ammonia","energy":"chemosynthesis","locomotion":"floating","senses":"thermosensing"},
+  {"world":"titan","complexity":"multicellular","biochemistry":"silicon","energy":"thermal","locomotion":"crawling","senses":"echolocation"},
+  {"world":"titan","complexity":"colony","biochemistry":"ammonia","energy":"radiation","locomotion":"floating","senses":"chemoreception"},
+  {"world":"enceladus","complexity":"multicellular","biochemistry":"carbon","energy":"chemosynthesis","locomotion":"swimming","senses":"echolocation"},
+  {"world":"enceladus","complexity":"complex","biochemistry":"silicon","energy":"thermal","locomotion":"sessile","senses":"thermosensing"},
+  {"world":"mars","complexity":"single-cell","biochemistry":"carbon","energy":"radiation","locomotion":"crawling","senses":"chemoreception"},
+  {"world":"mars","complexity":"multicellular","biochemistry":"ammonia","energy":"chemosynthesis","locomotion":"floating","senses":"electroreception"},
+  {"world":"trappist-1e","complexity":"colony","biochemistry":"carbon","energy":"photosynthesis","locomotion":"swimming","senses":"echolocation"},
+  {"world":"trappist-1e","complexity":"complex","biochemistry":"ammonia","energy":"radiation","locomotion":"crawling","senses":"thermosensing"}
+]

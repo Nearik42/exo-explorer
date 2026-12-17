@@ -1,0 +1,88 @@
+{
+  "id": "mars",
+  "name": "Mars",
+  "subtitle": "The Red Planet",
+  "type": "planet",
+  "theme": "cosmic",
+  "conditions": {
+    "surfaceTemp": { "min": 130, "max": 308, "unit": "K" },
+    "pressure": { "value": 0.006, "unit": "atm" },
+    "gravity": { "value": 0.378, "unit": "g" },
+    "atmosphere": ["CO2 (95.3%)", "N2 (2.7%)", "Ar (1.6%)", "O2 (0.13%)", "CO (0.08%)"],
+    "water": "confirmed",
+    "energySources": ["Solar radiation", "Perchlorate redox chemistry", "Potential subsurface geothermal"]
+  },
+  "habitability": {
+    "score": 45,
+    "confidence": "high",
+    "factors": { "water": 50, "energy": 55, "chemistry": 40, "stability": 30 }
+  },
+  "biosignatures": {
+    "detected": ["Seasonal methane fluctuations (Curiosity TLS)", "Hydrated minerals (clays, sulfates)", "Recurring slope lineae (briny water flows)", "Ancient river deltas and lakebeds"],
+    "theoretical": ["Subsurface methanogenic signatures", "Fossilized stromatolites", "Subsurface liquid water reservoirs"]
+  },
+  "speculativeBiology": {
+    "mostLikely": "Dormant or active subsurface chemolithotrophic microbes in briny aquifers",
+    "scenarios": [
+      {
+        "name": "Subsurface Brine Communities",
+        "description": "Microbial life surviving in deep subsurface briny aquifers, shielded from surface radiation and cold.",
+        "expertDetail": "MARSIS radar on Mars Express detected a putative ~20 km wide subsurface liquid water body under the south polar layered deposits at ~1.5 km depth. Perchlorate salts (discovered by Phoenix lander) depress the freezing point to ~200 K. Earth analogs in deep mines (e.g., Mponeng gold mine at 2.8 km depth) show microbes surviving on radiolysis-produced hydrogen for millions of years.",
+        "plausibility": 40,
+        "earthAnalog": "Desulforudis audaxviator in Mponeng Gold Mine, South Africa (2.8 km depth)",
+        "sources": ["Orosei et al. 2018, Science", "Onstott et al. 2019, Astrobiology"]
+      },
+      {
+        "name": "Perchlorate-Metabolizing Microbes",
+        "description": "Organisms using perchlorate salts as electron acceptors in Mars's regolith.",
+        "expertDetail": "Mars's soil contains 0.4-0.6% perchlorate by weight (Phoenix, Curiosity). On Earth, perchlorate-reducing bacteria (e.g., Dechloromonas) use perchlorate as a terminal electron acceptor. Under Mars conditions, organisms could couple perchlorate reduction with oxidation of reduced iron or sulfur minerals, operating at temperatures as low as 233 K in eutectic brines.",
+        "plausibility": 30,
+        "earthAnalog": "Perchlorate-reducing bacteria in Atacama Desert soils, Chile",
+        "sources": ["Hecht et al. 2009, Science", "Davila et al. 2013, Astrobiology"]
+      },
+      {
+        "name": "Fossil Microbial Life",
+        "description": "Preserved biosignatures from Mars's wetter Noachian epoch (3.5-4.1 Gya) when surface liquid water was abundant.",
+        "expertDetail": "During the Noachian period, Mars had a thicker CO2 atmosphere, warmer temperatures, and extensive surface water (Jezero crater lake, Gale crater lake). Curiosity found organic molecules (thiophenes, benzene, toluene) in 3.5 Gyr mudstones. Perseverance is collecting Jezero delta samples for Earth return by Mars Sample Return in the 2030s.",
+        "plausibility": 55,
+        "earthAnalog": "3.5 Gyr stromatolites in Pilbara, Western Australia",
+        "sources": ["Eigenbrode et al. 2018, Science", "Farley et al. 2022, Science"]
+      }
+    ]
+  },
+  "missions": [
+    {
+      "name": "Perseverance",
+      "agency": "NASA",
+      "status": "active",
+      "year": 2021,
+      "relevance": "Exploring Jezero crater delta, caching samples for Mars Sample Return, searching for biosignatures"
+    },
+    {
+      "name": "Curiosity",
+      "agency": "NASA",
+      "status": "active",
+      "year": 2012,
+      "relevance": "Discovered organic molecules and seasonal methane variations in Gale crater"
+    },
+    {
+      "name": "Mars Express",
+      "agency": "ESA",
+      "status": "active",
+      "year": 2003,
+      "relevance": "MARSIS radar detected putative subsurface liquid water under south polar cap"
+    },
+    {
+      "name": "ExoMars Rosalind Franklin",
+      "agency": "ESA",
+      "status": "planned",
+      "year": 2029,
+      "relevance": "Rover with 2m drill to access subsurface samples protected from radiation, search for biosignatures"
+    }
+  ],
+  "articles": [
+    "Eigenbrode et al. — Organic Matter Preserved in 3-Billion-Year-Old Mudstones at Gale Crater",
+    "Orosei et al. — Radar Evidence of Subglacial Liquid Water on Mars",
+    "NASA Mars Exploration Program Overview"
+  ]
+}

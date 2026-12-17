@@ -1,0 +1,82 @@
+{
+  "id": "europa",
+  "name": "Europa",
+  "subtitle": "Jupiter's Ocean Moon",
+  "type": "moon",
+  "parent": "Jupiter",
+  "theme": "ocean",
+  "conditions": {
+    "surfaceTemp": { "min": 86, "max": 132, "unit": "K" },
+    "pressure": { "value": 0.000000000001, "unit": "atm" },
+    "gravity": { "value": 0.134, "unit": "g" },
+    "atmosphere": ["O2 (trace)", "H2O (trace)"],
+    "water": "confirmed",
+    "energySources": ["Tidal heating", "Radiation-driven chemistry", "Potential hydrothermal vents"]
+  },
+  "habitability": {
+    "score": 82,
+    "confidence": "medium",
+    "factors": { "water": 95, "energy": 78, "chemistry": 72, "stability": 80 }
+  },
+  "biosignatures": {
+    "detected": ["Water ice surface", "Salt deposits (NaCl, MgSO4)", "Hydrogen peroxide"],
+    "theoretical": ["Methane plumes", "Phosphine", "Complex organics in ocean"]
+  },
+  "speculativeBiology": {
+    "mostLikely": "Chemolithoautotrophic microbial life in subsurface ocean near hydrothermal vents",
+    "scenarios": [
+      {
+        "name": "Hydrothermal Vent Ecosystems",
+        "description": "Microbial communities thriving near seafloor hydrothermal vents, using chemical energy from water-rock interactions.",
+        "expertDetail": "Tidal flexing of Europa's silicate mantle could drive hydrothermal circulation, producing hydrogen and reduced compounds. Serpentinization reactions at the ocean-rock interface could sustain methanogenic and sulfur-reducing archaea analogous to those at Earth's Lost City hydrothermal field.",
+        "plausibility": 75,
+        "earthAnalog": "Lost City Hydrothermal Field, Mid-Atlantic Ridge",
+        "sources": ["Hand et al. 2009, Astrobiology", "Vance et al. 2016, Astrobiology"]
+      },
+      {
+        "name": "Ice-Ocean Interface Communities",
+        "description": "Organisms living at the boundary between the ice shell and ocean, utilizing oxidants delivered from the irradiated surface.",
+        "expertDetail": "Jupiter's intense radiation produces oxidants (O2, H2O2) on Europa's surface ice. If ice shell convection or cracks transport these oxidants to the ocean, they could fuel aerobic metabolism. Models suggest enough O2 could be delivered to support macrofauna-level biomass.",
+        "plausibility": 50,
+        "earthAnalog": "Subglacial Lake Vostok microbial communities, Antarctica",
+        "sources": ["Greenberg 2010, Astrobiology", "Hand et al. 2007, Astrobiology"]
+      },
+      {
+        "name": "Brine Pocket Extremophiles",
+        "description": "Hardy microorganisms surviving in liquid brine pockets within the ice shell itself.",
+        "expertDetail": "Europa's ice shell likely contains pockets and lenses of liquid brine, kept fluid by high salt concentrations and local tidal heating. These could host halophilic organisms similar to those found in Earth's sea ice and deep salt deposits.",
+        "plausibility": 35,
+        "earthAnalog": "Sea ice brine channels in Arctic and Antarctic regions",
+        "sources": ["Schmidt et al. 2011, Nature", "Pappalardo et al. 2013, Astrobiology"]
+      }
+    ]
+  },
+  "missions": [
+    {
+      "name": "Europa Clipper",
+      "agency": "NASA",
+      "status": "active",
+      "year": 2024,
+      "relevance": "Detailed reconnaissance of Europa's ice shell, ocean, and composition via multiple flybys"
+    },
+    {
+      "name": "JUICE",
+      "agency": "ESA",
+      "status": "active",
+      "year": 2023,
+      "relevance": "Jupiter Icy Moons Explorer, will perform Europa flybys to study surface and subsurface"
+    },
+    {
+      "name": "Galileo",
+      "agency": "NASA",
+      "status": "completed",
+      "year": 1995,
+      "relevance": "Discovered Europa's subsurface ocean via magnetic field measurements"
+    }
+  ],
+  "articles": [
+    "NASA Europa Clipper Mission Overview",
+    "Pappalardo et al. — Europa's Ocean: Implications for Habitability",
+    "Hand & Carlson — Europa's Surface Chemistry and Potential for Life"
+  ]
+}

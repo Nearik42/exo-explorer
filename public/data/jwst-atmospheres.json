@@ -1,0 +1,255 @@
+{
+  "version": "2026-03-08",
+  "source": "Curated from published JWST papers and NASA press releases",
+  "planets": [
+    {
+      "id": "wasp-39-b",
+      "name": "WASP-39 b",
+      "hostname": "WASP-39",
+      "jwst_instruments": ["NIRSpec", "NIRCam", "NIRISS"],
+      "observation_date": "2022-07",
+      "key_finding": "First detailed JWST exoplanet spectrum — revealed CO2, water vapor, and photochemically-produced SO2",
+      "atmosphere_type": "Hot gas giant — clear atmosphere with clouds",
+      "temperature_k": 1170,
+      "molecules": {
+        "H2O": {"detected": true, "confidence": "definitive", "note": "Strong water vapor signature"},
+        "CO2": {"detected": true, "confidence": "definitive", "note": "First unambiguous CO2 detection in an exoplanet"},
+        "SO2": {"detected": true, "confidence": "definitive", "note": "First photochemistry detection — UV light creates SO2 from H2S"},
+        "CO": {"detected": true, "confidence": "probable", "note": "Carbon monoxide detected"},
+        "Na": {"detected": true, "confidence": "definitive", "note": "Sodium in upper atmosphere"},
+        "K": {"detected": true, "confidence": "probable", "note": "Potassium traces"},
+        "CH4": {"detected": false, "confidence": "definitive", "note": "Absent — too hot for methane"},
+        "O2": {"detected": false, "confidence": "definitive", "note": "Not detected"},
+        "O3": {"detected": false, "confidence": "definitive", "note": "Not detected"}
+      },
+      "biosignature_relevant": false,
+      "life_potential_notes": "Too hot (900°C) for life as we know it, but demonstrates JWST can detect atmospheric molecules",
+      "papers": ["Rustamkulov et al. 2023", "Alderson et al. 2023", "Feinstein et al. 2023"],
+      "spectrum_wavelength_range": [0.5, 5.5],
+      "spectrum_summary": [
+        {"wavelength": 1.4, "molecule": "H2O", "depth_ppm": 350},
+        {"wavelength": 2.7, "molecule": "CO2", "depth_ppm": 280},
+        {"wavelength": 4.05, "molecule": "SO2", "depth_ppm": 180},
+        {"wavelength": 4.3, "molecule": "CO2", "depth_ppm": 400}
+      ]
+    },
+    {
+      "id": "wasp-121-b",
+      "name": "WASP-121 b",
+      "hostname": "WASP-121",
+      "jwst_instruments": ["NIRSpec"],
+      "observation_date": "2023",
+      "key_finding": "Ultra-hot atmosphere with vaporized metals — iron, chromium, and vanadium clouds detected",
+      "atmosphere_type": "Ultra-hot Jupiter — metal-rich with extreme temperature inversion",
+      "temperature_k": 2700,
+      "molecules": {
+        "H2O": {"detected": true, "confidence": "definitive", "note": "Water vapor on the cooler night side"},
+        "VO": {"detected": true, "confidence": "definitive", "note": "Vanadium oxide — causes temperature inversion"},
+        "Fe": {"detected": true, "confidence": "definitive", "note": "Vaporized iron in the atmosphere"},
+        "Cr": {"detected": true, "confidence": "definitive", "note": "Chromium vapor detected"},
+        "TiO": {"detected": true, "confidence": "probable", "note": "Titanium oxide — drives extreme heating"},
+        "CO": {"detected": true, "confidence": "definitive", "note": "Carbon monoxide present"}
+      },
+      "biosignature_relevant": false,
+      "life_potential_notes": "At 2,400°C metals vaporize — this is one of the most extreme exoplanets known",
+      "papers": ["Mikal-Evans et al. 2023"],
+      "spectrum_wavelength_range": [0.8, 5.2],
+      "spectrum_summary": [
+        {"wavelength": 1.15, "molecule": "VO", "depth_ppm": 200},
+        {"wavelength": 1.4, "molecule": "H2O", "depth_ppm": 300},
+        {"wavelength": 2.3, "molecule": "CO", "depth_ppm": 250}
+      ]
+    },
+    {
+      "id": "k2-18-b",
+      "name": "K2-18 b",
+      "hostname": "K2-18",
+      "jwst_instruments": ["NIRISS", "NIRSpec"],
+      "observation_date": "2023-01",
+      "key_finding": "Possible biosignature! DMS (dimethyl sulfide) tentatively detected — on Earth only produced by life",
+      "atmosphere_type": "Hycean world candidate — possible ocean under hydrogen-rich atmosphere",
+      "temperature_k": 250,
+      "molecules": {
+        "CH4": {"detected": true, "confidence": "definitive", "note": "Methane — strong detection, unexpected abundance"},
+        "CO2": {"detected": true, "confidence": "definitive", "note": "Carbon dioxide confirmed"},
+        "DMS": {"detected": true, "confidence": "tentative", "note": "Dimethyl sulfide — on Earth only produced by living organisms (phytoplankton)"},
+        "H2O": {"detected": true, "confidence": "probable", "note": "Water vapor likely present"},
+        "NH3": {"detected": false, "confidence": "definitive", "note": "Absence of ammonia supports ocean hypothesis"},
+        "CO": {"detected": false, "confidence": "probable", "note": "Low CO supports biological methane cycle"}
+      },
+      "biosignature_relevant": true,
+      "life_potential_notes": "Most exciting JWST target! Temperature allows liquid water, methane+CO2 without ammonia suggests ocean surface. DMS would be a biosignature if confirmed. More observations scheduled.",
+      "papers": ["Madhusudhan et al. 2023"],
+      "spectrum_wavelength_range": [0.9, 5.2],
+      "spectrum_summary": [
+        {"wavelength": 1.15, "molecule": "CH4", "depth_ppm": 180},
+        {"wavelength": 1.7, "molecule": "CH4", "depth_ppm": 220},
+        {"wavelength": 2.3, "molecule": "CH4", "depth_ppm": 200},
+        {"wavelength": 2.7, "molecule": "CO2", "depth_ppm": 150},
+        {"wavelength": 3.4, "molecule": "DMS", "depth_ppm": 80}
+      ]
+    },
+    {
+      "id": "trappist-1-b",
+      "name": "TRAPPIST-1 b",
+      "hostname": "TRAPPIST-1",
+      "jwst_instruments": ["MIRI"],
+      "observation_date": "2022-11",
+      "key_finding": "No thick atmosphere detected — thermal emission suggests bare rock or very thin atmosphere",
+      "atmosphere_type": "Likely no significant atmosphere — bare rocky surface",
+      "temperature_k": 503,
+      "molecules": {},
+      "biosignature_relevant": false,
+      "life_potential_notes": "Too close to its star and likely lost its atmosphere to stellar radiation. Rules out Earth-like conditions on the innermost TRAPPIST-1 planet.",
+      "papers": ["Greene et al. 2023"],
+      "spectrum_wavelength_range": [12, 18],
+      "spectrum_summary": []
+    },
+    {
+      "id": "trappist-1-c",
+      "name": "TRAPPIST-1 c",
+      "hostname": "TRAPPIST-1",
+      "jwst_instruments": ["MIRI"],
+      "observation_date": "2023",
+      "key_finding": "Very thin or no atmosphere — rules out dense Venus-like CO2 atmosphere",
+      "atmosphere_type": "Thin or absent — not Venus-like",
+      "temperature_k": 380,
+      "molecules": {
+        "CO2": {"detected": false, "confidence": "definitive", "note": "Dense CO2 atmosphere ruled out — planet is not Venus-like"}
+      },
+      "biosignature_relevant": false,
+      "life_potential_notes": "The second TRAPPIST-1 planet also appears to lack a substantial atmosphere. This raises concerns about whether any TRAPPIST-1 planets can retain atmospheres.",
+      "papers": ["Zieba et al. 2023"],
+      "spectrum_wavelength_range": [12, 18],
+      "spectrum_summary": []
+    },
+    {
+      "id": "55-cnc-e",
+      "name": "55 Cancri e",
+      "hostname": "55 Cnc",
+      "jwst_instruments": ["NIRCam"],
+      "observation_date": "2023",
+      "key_finding": "First rocky exoplanet confirmed to have an atmosphere! Likely volcanic outgassing of CO2/CO",
+      "atmosphere_type": "Secondary atmosphere from volcanic activity",
+      "temperature_k": 2573,
+      "molecules": {
+        "CO2": {"detected": true, "confidence": "probable", "note": "Likely from volcanic outgassing"},
+        "CO": {"detected": true, "confidence": "probable", "note": "Carbon monoxide from volcanic activity"}
+      },
+      "biosignature_relevant": false,
+      "life_potential_notes": "At 2,300°C the surface is molten lava, but this proves rocky planets CAN maintain atmospheres — critical for habitability studies",
+      "papers": ["Hu et al. 2024"],
+      "spectrum_wavelength_range": [3.5, 5.5],
+      "spectrum_summary": [
+        {"wavelength": 4.3, "molecule": "CO2", "depth_ppm": 100},
+        {"wavelength": 4.6, "molecule": "CO", "depth_ppm": 80}
+      ]
+    },
+    {
+      "id": "wasp-107-b",
+      "name": "WASP-107 b",
+      "hostname": "WASP-107",
+      "jwst_instruments": ["MIRI"],
+      "observation_date": "2023",
+      "key_finding": "Sand (silicate) clouds and sulfur dioxide detected — first direct evidence of sand clouds on an exoplanet",
+      "atmosphere_type": "Warm Neptune with silicate clouds",
+      "temperature_k": 770,
+      "molecules": {
+        "SO2": {"detected": true, "confidence": "definitive", "note": "Sulfur dioxide from photochemistry"},
+        "SiO2": {"detected": true, "confidence": "definitive", "note": "Silicate (sand/quartz) clouds — it rains sand on this planet"},
+        "H2O": {"detected": true, "confidence": "definitive", "note": "Water vapor detected"}
+      },
+      "biosignature_relevant": false,
+      "life_potential_notes": "A fluffy Neptune-mass planet with exotic cloud chemistry — fascinating but not habitable",
+      "papers": ["Dyrek et al. 2024"],
+      "spectrum_wavelength_range": [5, 12],
+      "spectrum_summary": [
+        {"wavelength": 8.6, "molecule": "SiO2", "depth_ppm": 400},
+        {"wavelength": 7.7, "molecule": "SO2", "depth_ppm": 200}
+      ]
+    },
+    {
+      "id": "hd-189733-b",
+      "name": "HD 189733 b",
+      "hostname": "HD 189733",
+      "jwst_instruments": ["NIRSpec"],
+      "observation_date": "2023",
+      "key_finding": "H2S (hydrogen sulfide — rotten egg smell) detected for the first time in an exoplanet atmosphere",
+      "atmosphere_type": "Hot Jupiter with active sulfur chemistry",
+      "temperature_k": 1200,
+      "molecules": {
+        "H2S": {"detected": true, "confidence": "definitive", "note": "First detection of hydrogen sulfide — the planet smells like rotten eggs"},
+        "H2O": {"detected": true, "confidence": "definitive", "note": "Water vapor confirmed"},
+        "CO2": {"detected": true, "confidence": "definitive", "note": "Carbon dioxide present"},
+        "CO": {"detected": true, "confidence": "probable", "note": "Carbon monoxide likely"}
+      },
+      "biosignature_relevant": false,
+      "life_potential_notes": "The famous 'blue planet' with glass rain and 8,700 km/h winds — not habitable but a benchmark for atmospheric studies",
+      "papers": ["Fu et al. 2024"],
+      "spectrum_wavelength_range": [0.8, 5.2],
+      "spectrum_summary": [
+        {"wavelength": 1.4, "molecule": "H2O", "depth_ppm": 300},
+        {"wavelength": 2.5, "molecule": "H2S", "depth_ppm": 150},
+        {"wavelength": 4.3, "molecule": "CO2", "depth_ppm": 250}
+      ]
+    },
+    {
+      "id": "gj-1214-b",
+      "name": "GJ 1214 b",
+      "hostname": "GJ 1214",
+      "jwst_instruments": ["MIRI"],
+      "observation_date": "2023",
+      "key_finding": "Breakthrough! After a decade of featureless spectra, JWST finally saw through the haze — water-rich atmosphere with reflective clouds",
+      "atmosphere_type": "Sub-Neptune with heavy haze and possible water world",
+      "temperature_k": 596,
+      "molecules": {
+        "H2O": {"detected": true, "confidence": "probable", "note": "Water-rich atmosphere — possible steam world"},
+        "CH4": {"detected": false, "confidence": "probable", "note": "Methane absence constrains atmospheric models"}
+      },
+      "biosignature_relevant": false,
+      "life_potential_notes": "A possible water world with a steamy atmosphere — too hot for surface habitability but a key laboratory for understanding sub-Neptune atmospheres",
+      "papers": ["Kempton et al. 2023", "Gao et al. 2023"],
+      "spectrum_wavelength_range": [5, 12],
+      "spectrum_summary": [
+        {"wavelength": 5.0, "molecule": "H2O", "depth_ppm": 100}
+      ]
+    },
+    {
+      "id": "lhs-1140-b",
+      "name": "LHS 1140 b",
+      "hostname": "LHS 1140",
+      "jwst_instruments": ["NIRISS", "NIRSpec"],
+      "observation_date": "2024",
+      "key_finding": "Possible nitrogen-dominated atmosphere detected — if confirmed, most promising habitable exoplanet known",
+      "atmosphere_type": "Potentially nitrogen-rich (Earth-like composition)",
+      "temperature_k": 226,
+      "molecules": {
+        "N2": {"detected": true, "confidence": "tentative", "note": "Nitrogen atmosphere suggested — similar to Earth's main component"},
+        "CO2": {"detected": false, "confidence": "tentative", "note": "CO2-dominated atmosphere less likely"}
+      },
+      "biosignature_relevant": true,
+      "life_potential_notes": "A rocky super-Earth in the habitable zone with hints of a nitrogen atmosphere — if confirmed, this would be the most Earth-like atmosphere found outside our solar system. More JWST observations planned.",
+      "papers": ["Cadieux et al. 2024", "Damiano et al. 2024"],
+      "spectrum_wavelength_range": [0.6, 2.8],
+      "spectrum_summary": [
+        {"wavelength": 1.4, "molecule": "N2/H2O", "depth_ppm": 50}
+      ]
+    },
+    {
+      "id": "toi-700-d",
+      "name": "TOI-700 d",
+      "hostname": "TOI-700",
+      "jwst_instruments": [],
+      "observation_date": null,
+      "key_finding": "No JWST atmospheric data yet — Earth-sized habitable zone planet awaiting observation",
+      "atmosphere_type": "Unknown — awaiting JWST observation",
+      "temperature_k": 268,
+      "molecules": {},
+      "biosignature_relevant": true,
+      "life_potential_notes": "One of the best candidates for habitability — right temperature, right size. JWST observation would be groundbreaking but the star is faint, making it challenging.",
+      "papers": [],
+      "spectrum_wavelength_range": [],
+      "spectrum_summary": []
+    }
+  ]
+}

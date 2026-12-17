@@ -1,0 +1,528 @@
+{
+  "generated_at": "2026-03-16T05:00:00Z",
+  "pipeline": {
+    "name": "Gooper-1",
+    "description": "Autonomous ML system for TESS exoplanet transit detection",
+    "data_source": "NASA TESS via STScI S3",
+    "training_targets": 2392,
+    "candidate_pool": 4629
+  },
+  "model": {
+    "type": "XGBClassifier",
+    "final_val_auc": 0.9658348001005782,
+    "final_test_auc": 0.9610121836925961,
+    "threshold": 0.3200000000000001,
+    "recall": 0.921,
+    "precision": 0.878,
+    "total_experiments": 40,
+    "best_experiment": 40,
+    "notes": "Threshold 0.32 optimized for recall \u2014 better to investigate 5 false positives than miss 1 real planet"
+  },
+  "features": [
+    "transit_depth",
+    "transit_snr",
+    "transit_duration",
+    "transit_period",
+    "odd_even_ratio",
+    "secondary_depth",
+    "v_shape",
+    "oot_variability",
+    "lc_mad",
+    "n_transits_observed",
+    "stellar_radius",
+    "stellar_teff",
+    "stellar_mag",
+    "crowdsap",
+    "flfrcsap",
+    "cdpp0_5",
+    "cdpp1_0",
+    "cdpp2_0",
+    "pdcvar",
+    "crowding_proxy",
+    "cnn_prob",
+    "depth_snr_ratio",
+    "depth_duration_ratio",
+    "secondary_primary_ratio",
+    "snr_per_transit",
+    "depth_x_crowdsap",
+    "period_duration_ratio",
+    "variability_snr_ratio",
+    "stellar_density"
+  ],
+  "experiment_history": [
+    {
+      "experiment": 1,
+      "val_auc": 0.891,
+      "model": "XGBClassifier",
+      "note": "Full dataset baseline, n_points included (LEAKAGE)",
+      "hypothesis": null
+    },
+    {
+      "experiment": 2,
+      "val_auc": 0.865,
+      "model": "XGBClassifier",
+      "note": "n_points dropped, engineered features added (depth_over_radius2, period_over_duration, depth_x_snr)",
+      "hypothesis": null
+    },
+    {
+      "experiment": 3,
+      "val_auc": 0.882,
+      "model": "Ensemble(GBM+XGB+RF)",
+      "note": "Ensemble soft-voting, +secondary_ratio feature, n_points dropped",
+      "hypothesis": null
+    },
+    {
+      "experiment": 4,
+      "val_auc": 0.918729,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H063"
+    },
+    {
+      "experiment": 5,
+      "val_auc": 0.920361,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H003"
+    },
+    {
+      "experiment": 6,
+      "val_auc": 0.908162,
+      "model": "XGB",
+      "note": "",
+      "hypothesis": "H061"
+    },
+    {
+      "experiment": 7,
+      "val_auc": 0.920189,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H050"
+    },
+    {
+      "experiment": 8,
+      "val_auc": 0.920017,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H060"
+    },
+    {
+      "experiment": 9,
+      "val_auc": 0.917354,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H060"
+    },
+    {
+      "experiment": 10,
+      "val_auc": 0.920189,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 11,
+      "val_auc": 0.912973,
+      "model": "XGB",
+      "note": "",
+      "hypothesis": "H067"
+    },
+    {
+      "experiment": 12,
+      "val_auc": 0.917698,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H003"
+    },
+    {
+      "experiment": 13,
+      "val_auc": 0.921048,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H061"
+    },
+    {
+      "experiment": 14,
+      "val_auc": 0.921392,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H061"
+    },
+    {
+      "experiment": 15,
+      "val_auc": 0.918127,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H061"
+    },
+    {
+      "experiment": 16,
+      "val_auc": 0.921392,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H060"
+    },
+    {
+      "experiment": 17,
+      "val_auc": 0.918471,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H060"
+    },
+    {
+      "experiment": 18,
+      "val_auc": 0.918299,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H061"
+    },
+    {
+      "experiment": 19,
+      "val_auc": 0.917698,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H060"
+    },
+    {
+      "experiment": 20,
+      "val_auc": 0.921993,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H067"
+    },
+    {
+      "experiment": 21,
+      "val_auc": 0.91744,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H003"
+    },
+    {
+      "experiment": 22,
+      "val_auc": 0.918471,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 23,
+      "val_auc": 0.919845,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H063"
+    },
+    {
+      "experiment": 24,
+      "val_auc": 0.907474,
+      "model": "XGB",
+      "note": "",
+      "hypothesis": "H061"
+    },
+    {
+      "experiment": 25,
+      "val_auc": 0.920103,
+      "model": "Ensemble",
+      "note": "",
+      "hypothesis": "H050"
+    },
+    {
+      "experiment": 26,
+      "val_auc": 0.918986,
+      "model": "xgb_d4_n800_lr01",
+      "note": "XGBoost depth=4, n=800, lr=0.01",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 27,
+      "val_auc": 0.920189,
+      "model": "xgb_d3_n1000_lr01",
+      "note": "XGBoost depth=3, n=1000, lr=0.01",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 28,
+      "val_auc": 0.919845,
+      "model": "xgb_d7_n300_lr03",
+      "note": "XGBoost depth=7, n=300, lr=0.03",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 29,
+      "val_auc": 0.922595,
+      "model": "xgb_d5_n500_reg",
+      "note": "XGBoost depth=5, heavy regularization",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 30,
+      "val_auc": 0.909192,
+      "model": "extratrees",
+      "note": "ExtraTrees (extremely randomized)",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 31,
+      "val_auc": 0.920447,
+      "model": "rf_d20_n800",
+      "note": "RF depth=20, n=800",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 32,
+      "val_auc": 0.9189,
+      "model": "gbm_d5_n600",
+      "note": "GBM depth=5, n=600, lr=0.015",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 33,
+      "val_auc": 0.924141,
+      "model": "ens_xgb_extratrees",
+      "note": "Ensemble: XGB + ExtraTrees",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 34,
+      "val_auc": 0.925773,
+      "model": "ens_4models",
+      "note": "4-model ensemble: XGB+RF+GBM+ET",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 35,
+      "val_auc": 0.928007,
+      "model": "Ensemble+pca_noise+stellar_density",
+      "note": "Add PCA noise + stellar density",
+      "hypothesis": "H067"
+    },
+    {
+      "experiment": 36,
+      "val_auc": 0.924656,
+      "model": "Ensemble+pca_noise+rank_features",
+      "note": "Add PCA noise + rank transform",
+      "hypothesis": "H067"
+    },
+    {
+      "experiment": 37,
+      "val_auc": 0.923625,
+      "model": "Ensemble+crowd_interactions+poly_features",
+      "note": "Crowd interactions + poly",
+      "hypothesis": "H061"
+    },
+    {
+      "experiment": 38,
+      "val_auc": 0.92878,
+      "model": "Ensemble+pca_noise+stellar_density+rank_features",
+      "note": "PCA + stellar + rank (all marginal winners)",
+      "hypothesis": "H033"
+    },
+    {
+      "experiment": 39,
+      "val_auc": 0.924399,
+      "model": "Ensemble+depth_corrected+binary_flags",
+      "note": "Depth corrected + flags",
+      "hypothesis": "H061"
+    },
+    {
+      "experiment": 40,
+      "val_auc": 0.928007,
+      "model": "4-Ensemble(XGB+RF+GBM+ET)+PF-PCA10",
+      "note": "",
+      "hypothesis": null
+    }
+  ],
+  "approach": {
+    "phases": [
+      {
+        "name": "Data Collection",
+        "desc": "Download TESS light curves from NASA S3 archive \u2014 2,392 confirmed/false-positive targets"
+      },
+      {
+        "name": "Feature Engineering",
+        "desc": "Extract 29 transit features: depth, SNR, duration, period ratios, odd/even asymmetry, secondary eclipse, CROWDSAP, CDPP, stellar density"
+      },
+      {
+        "name": "AutoResearch Loop",
+        "desc": "AI agent autonomously runs 40 experiments: tests hypotheses, edits train.py, commits if better"
+      },
+      {
+        "name": "Inference",
+        "desc": "Apply best model to 4,629 unclassified Planet Candidates \u2014 score each by planet probability"
+      },
+      {
+        "name": "TLS Validation",
+        "desc": "Transit Least Squares analysis on Top-50 candidates \u2014 independent transit detection to confirm ML predictions"
+      }
+    ]
+  },
+  "status": "complete",
+  "inference_summary": {
+    "total_pc_scored": 3225,
+    "predicted_planets": 714,
+    "tls_analyzed": 50,
+    "tls_strong_sde50": 26,
+    "tls_exceptional_sde100": 4
+  },
+  "top_candidates": [
+    {
+      "toi": "1215.01",
+      "tic_id": 453260209,
+      "ml_score": 0.7775,
+      "tls_sde": 177.84,
+      "period_days": 1.21244,
+      "run_quality": "full"
+    },
+    {
+      "toi": "4350.01",
+      "tic_id": 50379036,
+      "ml_score": 0.8455,
+      "tls_sde": 116.06,
+      "period_days": 4.876,
+      "run_quality": "full"
+    },
+    {
+      "toi": "1226.01",
+      "tic_id": 177115354,
+      "ml_score": 0.9193,
+      "tls_sde": 113.85,
+      "period_days": 3.9288,
+      "run_quality": "full"
+    },
+    {
+      "toi": "2195.01",
+      "tic_id": 24695044,
+      "ml_score": 0.9012,
+      "tls_sde": 103.57,
+      "period_days": 4.1646,
+      "run_quality": "full"
+    },
+    {
+      "toi": "1845.01",
+      "tic_id": 272758199,
+      "ml_score": 0.7861,
+      "tls_sde": 96.45,
+      "period_days": 3.66104,
+      "run_quality": "full"
+    },
+    {
+      "toi": "5707.01",
+      "tic_id": 441614965,
+      "ml_score": 0.846,
+      "tls_sde": 95.37,
+      "period_days": 2.0364,
+      "run_quality": "full"
+    },
+    {
+      "toi": "802.01",
+      "tic_id": 167303382,
+      "ml_score": 0.8206,
+      "tls_sde": 82.11,
+      "period_days": 3.6939,
+      "run_quality": "downsampled"
+    },
+    {
+      "toi": "6662.01",
+      "tic_id": 418343229,
+      "ml_score": 0.7911,
+      "tls_sde": 79.92,
+      "period_days": 0.88184,
+      "run_quality": "full"
+    },
+    {
+      "toi": "754.01",
+      "tic_id": 72985822,
+      "ml_score": 0.9255,
+      "tls_sde": 72.31,
+      "period_days": 3.864,
+      "run_quality": "full"
+    },
+    {
+      "toi": "1436.01",
+      "tic_id": 154383539,
+      "ml_score": 0.8171,
+      "tls_sde": 65.84,
+      "period_days": 0.8676,
+      "run_quality": "downsampled"
+    },
+    {
+      "toi": "797.02",
+      "tic_id": 271596225,
+      "ml_score": 0.8904,
+      "tls_sde": 65.11,
+      "period_days": 3.6016,
+      "run_quality": "full"
+    },
+    {
+      "toi": "4327.01",
+      "tic_id": 140687214,
+      "ml_score": 0.7945,
+      "tls_sde": 64.94,
+      "period_days": 0.8303,
+      "run_quality": "downsampled"
+    },
+    {
+      "toi": "1757.02",
+      "tic_id": 367753709,
+      "ml_score": 0.8473,
+      "tls_sde": 64.5,
+      "period_days": 4.2514,
+      "run_quality": "full"
+    },
+    {
+      "toi": "166.01",
+      "tic_id": 147203645,
+      "ml_score": 0.8542,
+      "tls_sde": 61.82,
+      "period_days": 5.0611,
+      "run_quality": "full"
+    },
+    {
+      "toi": "1765.01",
+      "tic_id": 272672133,
+      "ml_score": 0.8153,
+      "tls_sde": 61.64,
+      "period_days": 3.494,
+      "run_quality": "downsampled"
+    },
+    {
+      "toi": "702.01",
+      "tic_id": 237914496,
+      "ml_score": 0.8151,
+      "tls_sde": 59.01,
+      "period_days": 3.5681,
+      "run_quality": "downsampled"
+    },
+    {
+      "toi": "5229.01",
+      "tic_id": 288428649,
+      "ml_score": 0.7724,
+      "tls_sde": 58.13,
+      "period_days": 5.91854,
+      "run_quality": "full"
+    },
+    {
+      "toi": "5974.01",
+      "tic_id": 354173595,
+      "ml_score": 0.7943,
+      "tls_sde": 56.44,
+      "period_days": 1.7267,
+      "run_quality": "downsampled"
+    },
+    {
+      "toi": "1718.01",
+      "tic_id": 257241363,
+      "ml_score": 0.7934,
+      "tls_sde": 53.98,
+      "period_days": 5.5871,
+      "run_quality": "downsampled"
+    },
+    {
+      "toi": "4614.01",
+      "tic_id": 408809625,
+      "ml_score": 0.8798,
+      "tls_sde": 53.7,
+      "period_days": 13.8356,
+      "run_quality": "full"
+    }
+  ]
+}

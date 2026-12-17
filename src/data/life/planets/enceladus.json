@@ -1,0 +1,82 @@
+{
+  "id": "enceladus",
+  "name": "Enceladus",
+  "subtitle": "Saturn's Geyser Moon",
+  "type": "moon",
+  "parent": "Saturn",
+  "theme": "ocean",
+  "conditions": {
+    "surfaceTemp": { "min": 33, "max": 145, "unit": "K" },
+    "pressure": { "value": 0.000000000001, "unit": "atm" },
+    "gravity": { "value": 0.0113, "unit": "g" },
+    "atmosphere": ["H2O (dominant near south pole)", "N2 (trace)", "CO2 (trace)", "CH4 (trace)"],
+    "water": "confirmed",
+    "energySources": ["Tidal heating", "Hydrothermal activity", "Water-rock interactions"]
+  },
+  "habitability": {
+    "score": 78,
+    "confidence": "medium",
+    "factors": { "water": 98, "energy": 80, "chemistry": 75, "stability": 55 }
+  },
+  "biosignatures": {
+    "detected": ["Water vapor plumes", "Silica nanoparticles", "Molecular hydrogen (H2)", "Complex organic molecules", "Sodium salts"],
+    "theoretical": ["Amino acids", "Phosphorus compounds", "Methanogenic byproducts"]
+  },
+  "speculativeBiology": {
+    "mostLikely": "Methanogenic archaea in a subsurface ocean sustained by hydrothermal vents",
+    "scenarios": [
+      {
+        "name": "Hydrothermal Methanogens",
+        "description": "Methanogenic microorganisms using H2 and CO2 from hydrothermal vents to produce methane as a metabolic byproduct.",
+        "expertDetail": "Cassini detected molecular hydrogen in Enceladus's plumes, consistent with active serpentinization at the ocean floor. The H2/CO2 ratio measured suggests conditions thermodynamically favorable for methanogenesis. Laboratory simulations show Earth methanogens can thrive under Enceladus-analog conditions at ~1 bar and 60-90°C near vents.",
+        "plausibility": 70,
+        "earthAnalog": "Methanogenic archaea at the Kairei hydrothermal field, Indian Ocean",
+        "sources": ["Waite et al. 2017, Science", "Taubner et al. 2018, Nature Communications"]
+      },
+      {
+        "name": "Plume-Borne Microbes",
+        "description": "Microorganisms ejected from the subsurface ocean through cryovolcanic plumes at the south polar tiger stripes.",
+        "expertDetail": "The south polar geysers eject material from the subsurface ocean at ~1,400 km/h through fractures in the ice shell. If life exists in the ocean, frozen or desiccated cells could be present in plume ice grains. Cassini's CDA instrument detected complex macromolecular organics (>200 amu) in some ice grains.",
+        "plausibility": 45,
+        "earthAnalog": "Airborne microorganisms ejected from hot springs at Yellowstone",
+        "sources": ["Postberg et al. 2018, Nature", "Porco et al. 2017, Astrobiology"]
+      },
+      {
+        "name": "Ice Shell Brine Organisms",
+        "description": "Extremophiles surviving in warm brine reservoirs within the south polar ice shell.",
+        "expertDetail": "Gravity and libration data suggest the ice shell is thinner at the south pole (~5 km vs ~20 km average). Tidal dissipation models predict localized melting and brine pockets. These could host psychrophilic or halophilic organisms utilizing dissolved organics as carbon sources.",
+        "plausibility": 30,
+        "earthAnalog": "Microbial communities in Blood Falls, Taylor Glacier, Antarctica",
+        "sources": ["Čadek et al. 2016, Geophysical Research Letters", "Thomas et al. 2016, Icarus"]
+      }
+    ]
+  },
+  "missions": [
+    {
+      "name": "Cassini-Huygens",
+      "agency": "NASA/ESA",
+      "status": "completed",
+      "year": 1997,
+      "relevance": "Discovered Enceladus's water plumes, sampled plume composition, detected hydrothermal activity indicators"
+    },
+    {
+      "name": "Enceladus Orbilander",
+      "agency": "NASA",
+      "status": "planned",
+      "year": 2038,
+      "relevance": "Proposed flagship mission to orbit Enceladus and land near south polar vents to search for biosignatures"
+    },
+    {
+      "name": "JUICE",
+      "agency": "ESA",
+      "status": "active",
+      "year": 2023,
+      "relevance": "While focused on Jupiter system, will inform comparative icy moon science relevant to Enceladus"
+    }
+  ],
+  "articles": [
+    "Waite et al. — Cassini Finds Molecular Hydrogen in the Enceladus Plume",
+    "Postberg et al. — Macromolecular Organic Compounds from Enceladus",
+    "NASA Enceladus Orbilander Concept Study Report"
+  ]
+}

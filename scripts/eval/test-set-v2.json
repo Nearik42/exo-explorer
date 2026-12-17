@@ -1,0 +1,14 @@
+[
+  {"world": "europa", "biochemistry": "carbon", "energy": "chemosynthesis", "complexity": "single-cell", "locomotion": "floating", "senses": "chemoreception"},
+  {"world": "europa", "biochemistry": "carbon", "energy": "thermal", "complexity": "multicellular", "locomotion": "swimming", "senses": "echolocation"},
+  {"world": "europa", "biochemistry": "carbon", "energy": "chemosynthesis", "complexity": "complex", "locomotion": "crawling", "senses": "electroreception"},
+  {"world": "titan", "biochemistry": "ammonia", "energy": "chemosynthesis", "complexity": "single-cell", "locomotion": "sessile", "senses": "chemoreception"},
+  {"world": "titan", "biochemistry": "ammonia", "energy": "chemosynthesis", "complexity": "colony", "locomotion": "floating", "senses": "thermosensing"},
+  {"world": "titan", "biochemistry": "silicon", "energy": "chemosynthesis", "complexity": "multicellular", "locomotion": "crawling", "senses": "thermosensing"},
+  {"world": "mars", "biochemistry": "carbon", "energy": "chemosynthesis", "complexity": "single-cell", "locomotion": "crawling", "senses": "chemoreception"},
+  {"world": "mars", "biochemistry": "carbon", "energy": "radiation", "complexity": "colony", "locomotion": "sessile", "senses": "thermosensing"},
+  {"world": "k2-18b", "biochemistry": "carbon", "energy": "chemosynthesis", "complexity": "complex", "locomotion": "swimming", "senses": "echolocation"},
+  {"world": "kepler-442b", "biochemistry": "carbon", "energy": "photosynthesis", "complexity": "multicellular", "locomotion": "crawling", "senses": "chemoreception"},
+  {"world": "proxima-b", "biochemistry": "carbon", "energy": "radiation", "complexity": "colony", "locomotion": "floating", "senses": "thermosensing"},
+  {"world": "ganymede", "biochemistry": "carbon", "energy": "chemosynthesis", "complexity": "multicellular", "locomotion": "swimming", "senses": "electroreception"}
+]

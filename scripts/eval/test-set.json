@@ -1,0 +1,7 @@
+[
+  {"world":"europa","complexity":"multicellular","biochemistry":"carbon","energy":"chemosynthesis","locomotion":"swimming","senses":"echolocation"},
+  {"world":"titan","complexity":"colony","biochemistry":"ammonia","energy":"thermal","locomotion":"floating","senses":"thermosensing"},
+  {"world":"enceladus","complexity":"single-cell","biochemistry":"silicon","energy":"chemosynthesis","locomotion":"sessile","senses":"chemoreception"},
+  {"world":"mars","complexity":"complex","biochemistry":"carbon","energy":"radiation","locomotion":"crawling","senses":"electroreception"},
+  {"world":"trappist-1e","complexity":"multicellular","biochemistry":"ammonia","energy":"photosynthesis","locomotion":"floating","senses":"echolocation"}
+]

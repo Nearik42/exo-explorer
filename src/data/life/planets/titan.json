@@ -1,0 +1,75 @@
+{
+  "id": "titan",
+  "name": "Titan",
+  "subtitle": "Saturn's Methane World",
+  "type": "moon",
+  "parent": "Saturn",
+  "theme": "cosmic",
+  "conditions": {
+    "surfaceTemp": { "min": 90, "max": 94, "unit": "K" },
+    "pressure": { "value": 1.45, "unit": "atm" },
+    "gravity": { "value": 0.138, "unit": "g" },
+    "atmosphere": ["N2 (95-98%)", "CH4 (1.4-5%)", "H2 (0.1%)", "C2H6 (trace)", "C2H2 (trace)", "HCN (trace)"],
+    "water": "possible",
+    "energySources": ["Solar UV photochemistry", "Cosmic ray chemistry", "Potential subsurface ocean heat", "Acetylene reduction"]
+  },
+  "habitability": {
+    "score": 55,
+    "confidence": "low",
+    "factors": { "water": 35, "energy": 60, "chemistry": 85, "stability": 70 }
+  },
+  "biosignatures": {
+    "detected": ["Complex tholins in atmosphere", "Surface methane/ethane lakes", "Atmospheric hydrogen depletion near surface", "Acetylene depletion at surface"],
+    "theoretical": ["Non-water-based metabolic signatures", "Vinyl cyanide (acrylonitrile) cell membranes", "Anomalous isotopic ratios in methane"]
+  },
+  "speculativeBiology": {
+    "mostLikely": "Exotic methanogenic or acetylogenic life using liquid methane as solvent instead of water",
+    "scenarios": [
+      {
+        "name": "Methane-Based Surface Life",
+        "description": "Organisms using liquid methane/ethane as a biochemical solvent, with a fundamentally different chemistry than terrestrial life.",
+        "expertDetail": "Titan's surface lakes of liquid methane and ethane at 94 K could theoretically host life based on reverse-water biochemistry. Modeling by Stevenson (2015) proposed azotosomes — cell membranes made from acrylonitrile (vinyl cyanide) that are stable in cryogenic methane. Cassini VIMS detected large deposits of acrylonitrile in Titan's atmosphere. Such organisms might metabolize acetylene and hydrogen, producing methane.",
+        "plausibility": 25,
+        "earthAnalog": "No direct Earth analog — truly alien biochemistry",
+        "sources": ["Stevenson et al. 2015, Science Advances", "Palmer et al. 2017, Science Advances"]
+      },
+      {
+        "name": "Subsurface Water Ocean Life",
+        "description": "Conventional water-based microorganisms in Titan's deep subsurface ammonia-water ocean.",
+        "expertDetail": "Gravity and Schumann resonance measurements from Cassini suggest Titan harbors a subsurface ocean of water mixed with ammonia at ~50-100 km depth. Ammonia acts as antifreeze, keeping water liquid at ~176 K. While conditions are harsh, ammonia-tolerant extremophiles could potentially exist, using chemical energy from water-rock interactions.",
+        "plausibility": 40,
+        "earthAnalog": "Ammonia-tolerant extremophiles in high-pH soda lakes",
+        "sources": ["Iess et al. 2012, Science", "Béghin et al. 2012, Icarus"]
+      },
+      {
+        "name": "Atmospheric Photochemical Life",
+        "description": "Airborne microorganisms floating in Titan's dense atmosphere, utilizing photochemical energy.",
+        "expertDetail": "Titan's thick, hazy atmosphere with abundant organic molecules and UV-driven photochemistry could support aerial biospheres. At altitudes of 60-100 km, temperatures are warmer and organic aerosol particles (tholins) are abundant. Hypothetical airborne organisms could use HCN polymers and tholin chemistry as metabolic substrates.",
+        "plausibility": 15,
+        "earthAnalog": "Atmospheric microbial communities in Earth's upper troposphere",
+        "sources": ["Lunine 2010, Astrobiology", "Raulin et al. 2012, Chemical Society Reviews"]
+      }
+    ]
+  },
+  "missions": [
+    {
+      "name": "Cassini-Huygens",
+      "agency": "NASA/ESA",
+      "status": "completed",
+      "year": 1997,
+      "relevance": "Huygens probe landed on Titan's surface; Cassini mapped methane lakes and characterized the atmosphere over 13 years"
+    },
+    {
+      "name": "Dragonfly",
+      "agency": "NASA",
+      "status": "planned",
+      "year": 2028,
+      "relevance": "Rotorcraft lander to explore Titan's surface, sample organics at multiple sites, and search for chemical biosignatures"
+    }
+  ],
+  "articles": [
+    "Hörst — Titan's Atmosphere and Climate",
+    "Stevenson et al. — Membrane Alternatives in Worlds Without Oxygen",
+    "NASA Dragonfly Mission Overview"
+  ]
+}

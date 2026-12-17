@@ -1,0 +1,1113 @@
+{
+  "europa": [
+    {
+      "name": "Protoventanchor",
+      "world": "europa",
+      "worldName": "Europa",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 67,
+        "label": "Highly Plausible",
+        "reasoning": [
+          "europa habitability basis: 22/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 45/45",
+          "Final: 67% \u2014 Highly Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through liquid water, harvesting chemical energy from its environment. Hydrothermal vents provide the chemical gradients needed for chemosynthesis, mirroring deep-sea ecosystems on Earth. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Neoventnaut",
+      "world": "europa",
+      "worldName": "Europa",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "swimming",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 66,
+        "label": "Highly Plausible",
+        "reasoning": [
+          "europa habitability basis: 22/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Swimming / Jetting: +8",
+          "Chemoreception: +10",
+          "Trait compatibility: 44/45",
+          "Final: 66% \u2014 Highly Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism propelling through liquid through liquid water, harvesting chemical energy from its environment. Hydrothermal vents provide the chemical gradients needed for chemosynthesis, mirroring deep-sea ecosystems on Earth. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Protoventveil",
+      "world": "europa",
+      "worldName": "Europa",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "floating",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 63,
+        "label": "Plausible",
+        "reasoning": [
+          "europa habitability basis: 22/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Floating / Drifting: +5",
+          "Chemoreception: +10",
+          "Trait compatibility: 41/45",
+          "Final: 63% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism drifting passively in currents through liquid water, harvesting chemical energy from its environment. Hydrothermal vents provide the chemical gradients needed for chemosynthesis, mirroring deep-sea ecosystems on Earth. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    }
+  ],
+  "enceladus": [
+    {
+      "name": "Biosulforoot",
+      "world": "enceladus",
+      "worldName": "Enceladus",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 65,
+        "label": "Highly Plausible",
+        "reasoning": [
+          "enceladus habitability basis: 20/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 45/45",
+          "Final: 65% \u2014 Highly Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through liquid water, harvesting chemical energy from its environment. Hydrothermal vents provide the chemical gradients needed for chemosynthesis, mirroring deep-sea ecosystems on Earth. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Aquasulfonaut",
+      "world": "enceladus",
+      "worldName": "Enceladus",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "swimming",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 64,
+        "label": "Plausible",
+        "reasoning": [
+          "enceladus habitability basis: 20/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Swimming / Jetting: +8",
+          "Chemoreception: +10",
+          "Trait compatibility: 44/45",
+          "Final: 64% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism propelling through liquid through liquid water, harvesting chemical energy from its environment. Hydrothermal vents provide the chemical gradients needed for chemosynthesis, mirroring deep-sea ecosystems on Earth. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Biochemoveil",
+      "world": "enceladus",
+      "worldName": "Enceladus",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "floating",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 61,
+        "label": "Plausible",
+        "reasoning": [
+          "enceladus habitability basis: 20/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Floating / Drifting: +5",
+          "Chemoreception: +10",
+          "Trait compatibility: 41/45",
+          "Final: 61% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism drifting passively in currents through liquid water, harvesting chemical energy from its environment. Hydrothermal vents provide the chemical gradients needed for chemosynthesis, mirroring deep-sea ecosystems on Earth. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    }
+  ],
+  "titan": [
+    {
+      "name": "Hydromethocrest",
+      "world": "titan",
+      "worldName": "Titan",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 59,
+        "label": "Plausible",
+        "reasoning": [
+          "titan habitability basis: 14/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 45/45",
+          "Final: 59% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through dense atmosphere, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Hydroventglider",
+      "world": "titan",
+      "worldName": "Titan",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "floating",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 55,
+        "label": "Plausible",
+        "reasoning": [
+          "titan habitability basis: 14/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Floating / Drifting: +5",
+          "Chemoreception: +10",
+          "Trait compatibility: 41/45",
+          "Final: 55% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism drifting passively in currents through dense atmosphere, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Neosulfopede",
+      "world": "titan",
+      "worldName": "Titan",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "crawling",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 54,
+        "label": "Plausible",
+        "reasoning": [
+          "titan habitability basis: 14/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Crawling / Burrowing: +3",
+          "Chemoreception: +10",
+          "Trait compatibility: 40/45",
+          "Final: 54% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism creeping along surfaces through dense atmosphere, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    }
+  ],
+  "mars": [
+    {
+      "name": "Neochemocoral",
+      "world": "mars",
+      "worldName": "Mars",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 57,
+        "label": "Plausible",
+        "reasoning": [
+          "mars habitability basis: 12/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 45/45",
+          "Final: 57% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through thin atmosphere, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Biomethoworm",
+      "world": "mars",
+      "worldName": "Mars",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "crawling",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 52,
+        "label": "Plausible",
+        "reasoning": [
+          "mars habitability basis: 12/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Crawling / Burrowing: +3",
+          "Chemoreception: +10",
+          "Trait compatibility: 40/45",
+          "Final: 52% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism creeping along surfaces through thin atmosphere, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Biogammaroot",
+      "world": "mars",
+      "worldName": "Mars",
+      "biochemistry": "carbon",
+      "energy": "radiation",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 46,
+        "label": "Plausible",
+        "reasoning": [
+          "mars habitability basis: 12/40",
+          "Carbon-based: +15",
+          "Radiation Harvesting: -3",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 34/45",
+          "Final: 46% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through thin atmosphere, converting ambient radiation into metabolic fuel. High radiation levels make radiation harvesting viable, similar to radiotrophic fungi found in Chernobyl. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    }
+  ],
+  "trappist-1e": [
+    {
+      "name": "Protochemocrest",
+      "world": "trappist-1e",
+      "worldName": "TRAPPIST-1e",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 63,
+        "label": "Plausible",
+        "reasoning": [
+          "trappist-1e habitability basis: 18/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 45/45",
+          "Final: 63% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through liquid water, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Neomethofin",
+      "world": "trappist-1e",
+      "worldName": "TRAPPIST-1e",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "swimming",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 62,
+        "label": "Plausible",
+        "reasoning": [
+          "trappist-1e habitability basis: 18/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Swimming / Jetting: +8",
+          "Chemoreception: +10",
+          "Trait compatibility: 44/45",
+          "Final: 62% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism propelling through liquid through liquid water, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Bioheliocrest",
+      "world": "trappist-1e",
+      "worldName": "TRAPPIST-1e",
+      "biochemistry": "carbon",
+      "energy": "photosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 62,
+        "label": "Plausible",
+        "reasoning": [
+          "trappist-1e habitability basis: 18/40",
+          "Carbon-based: +15",
+          "Photosynthesis: +10",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 44/45",
+          "Final: 62% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through liquid water, capturing starlight through photosynthetic pigments. Starlight reaching TRAPPIST-1e enables photosynthetic metabolism, a proven energy strategy. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    }
+  ],
+  "proxima-b": [
+    {
+      "name": "Carbothermoanchor",
+      "world": "proxima-b",
+      "worldName": "Proxima Centauri b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 61,
+        "label": "Plausible",
+        "reasoning": [
+          "proxima-b habitability basis: 16/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 45/45",
+          "Final: 61% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through thin atmosphere, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Aquachromocoral",
+      "world": "proxima-b",
+      "worldName": "Proxima Centauri b",
+      "biochemistry": "carbon",
+      "energy": "photosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 60,
+        "label": "Plausible",
+        "reasoning": [
+          "proxima-b habitability basis: 16/40",
+          "Carbon-based: +15",
+          "Photosynthesis: +10",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 44/45",
+          "Final: 60% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through thin atmosphere, capturing starlight through photosynthetic pigments. Starlight reaching Proxima Centauri b enables photosynthetic metabolism, a proven energy strategy. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Hydroventborer",
+      "world": "proxima-b",
+      "worldName": "Proxima Centauri b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "crawling",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 56,
+        "label": "Plausible",
+        "reasoning": [
+          "proxima-b habitability basis: 16/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Crawling / Burrowing: +3",
+          "Chemoreception: +10",
+          "Trait compatibility: 40/45",
+          "Final: 56% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism creeping along surfaces through thin atmosphere, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    }
+  ],
+  "kepler-442b": [
+    {
+      "name": "Biothermoroot",
+      "world": "kepler-442b",
+      "worldName": "Kepler-442b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 65,
+        "label": "Highly Plausible",
+        "reasoning": [
+          "kepler-442b habitability basis: 20/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 45/45",
+          "Final: 65% \u2014 Highly Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through liquid water, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Bioheliocrest",
+      "world": "kepler-442b",
+      "worldName": "Kepler-442b",
+      "biochemistry": "carbon",
+      "energy": "photosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 64,
+        "label": "Plausible",
+        "reasoning": [
+          "kepler-442b habitability basis: 20/40",
+          "Carbon-based: +15",
+          "Photosynthesis: +10",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 44/45",
+          "Final: 64% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through liquid water, capturing starlight through photosynthetic pigments. Starlight reaching Kepler-442b enables photosynthetic metabolism, a proven energy strategy. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Carbothermotread",
+      "world": "kepler-442b",
+      "worldName": "Kepler-442b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "crawling",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 60,
+        "label": "Plausible",
+        "reasoning": [
+          "kepler-442b habitability basis: 20/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Crawling / Burrowing: +3",
+          "Chemoreception: +10",
+          "Trait compatibility: 40/45",
+          "Final: 60% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism creeping along surfaces through liquid water, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    }
+  ],
+  "k2-18b": [
+    {
+      "name": "Carbomethocrest",
+      "world": "k2-18b",
+      "worldName": "K2-18b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 64,
+        "label": "Plausible",
+        "reasoning": [
+          "k2-18b habitability basis: 19/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 45/45",
+          "Final: 64% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through liquid water, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Biochemovex",
+      "world": "k2-18b",
+      "worldName": "K2-18b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "swimming",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 63,
+        "label": "Plausible",
+        "reasoning": [
+          "k2-18b habitability basis: 19/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Swimming / Jetting: +8",
+          "Chemoreception: +10",
+          "Trait compatibility: 44/45",
+          "Final: 63% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism propelling through liquid through liquid water, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Aquaphotocoral",
+      "world": "k2-18b",
+      "worldName": "K2-18b",
+      "biochemistry": "carbon",
+      "energy": "photosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 63,
+        "label": "Plausible",
+        "reasoning": [
+          "k2-18b habitability basis: 19/40",
+          "Carbon-based: +15",
+          "Photosynthesis: +10",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 44/45",
+          "Final: 63% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through liquid water, capturing starlight through photosynthetic pigments. Starlight reaching K2-18b enables photosynthetic metabolism, a proven energy strategy. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Biosulfoglider",
+      "world": "k2-18b",
+      "worldName": "K2-18 b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "floating",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 73,
+        "label": "Highly Plausible",
+        "reasoning": [
+          "K2-18 b: JWST-observed exoplanet",
+          "carbon biochemistry in K2-18 b conditions",
+          "chemosynthesis energy source",
+          "Final: 73% \u2014 Highly Plausible"
+        ]
+      },
+      "description": "A carbon-based organism adapted to K2-18 b, drifting through atmospheric layers. JWST observations of this world's atmosphere inform which biochemistries and energy sources are scientifically plausible.",
+      "imageUrl": null
+    }
+  ],
+  "ganymede": [
+    {
+      "name": "Protoventcoral",
+      "world": "ganymede",
+      "worldName": "Ganymede",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 59,
+        "label": "Plausible",
+        "reasoning": [
+          "ganymede habitability basis: 14/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Sessile / Anchored: +10",
+          "Chemoreception: +10",
+          "Trait compatibility: 45/45",
+          "Final: 59% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism anchored firmly in place through liquid water, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Aquathermofin",
+      "world": "ganymede",
+      "worldName": "Ganymede",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "swimming",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 58,
+        "label": "Plausible",
+        "reasoning": [
+          "ganymede habitability basis: 14/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Swimming / Jetting: +8",
+          "Chemoreception: +10",
+          "Trait compatibility: 44/45",
+          "Final: 58% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism propelling through liquid through liquid water, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Aquamethopede",
+      "world": "ganymede",
+      "worldName": "Ganymede",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "crawling",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 54,
+        "label": "Plausible",
+        "reasoning": [
+          "ganymede habitability basis: 14/40",
+          "Carbon-based: +15",
+          "Chemosynthesis: +12",
+          "Single-celled: +15",
+          "Crawling / Burrowing: +3",
+          "Chemoreception: +10",
+          "Trait compatibility: 40/45",
+          "Final: 54% \u2014 Plausible",
+          "Note: Scores are capped at 85% because extraterrestrial life remains unconfirmed."
+        ]
+      },
+      "description": "A carbon-based organism creeping along surfaces through liquid water, harvesting chemical energy from its environment. Carbon chemistry in liquid water is the most well-understood basis for life.",
+      "imageUrl": null
+    }
+  ],
+  "wasp-39-b": [
+    {
+      "name": "Pyrothermodrift",
+      "world": "wasp-39-b",
+      "worldName": "WASP-39 b",
+      "biochemistry": "silicon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "floating",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 56,
+        "label": "Plausible",
+        "reasoning": [
+          "WASP-39 b: JWST-observed exoplanet",
+          "silicon biochemistry in WASP-39 b conditions",
+          "chemosynthesis energy source",
+          "Final: 56% \u2014 Plausible"
+        ]
+      },
+      "description": "A silicon-based extremophile drifting through atmospheric layers in the superheated atmosphere of WASP-39 b. At temperatures exceeding 1000K, only the most exotic biochemistries could persist \u2014 this organism thrives on radiation and atmospheric chemistry.",
+      "imageUrl": null
+    },
+    {
+      "name": "Crystoradioplume",
+      "world": "wasp-39-b",
+      "worldName": "WASP-39 b",
+      "biochemistry": "silicon",
+      "energy": "radiation",
+      "complexity": "single-cell",
+      "locomotion": "floating",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 53,
+        "label": "Plausible",
+        "reasoning": [
+          "WASP-39 b: JWST-observed exoplanet",
+          "silicon biochemistry in WASP-39 b conditions",
+          "radiation energy source",
+          "Final: 53% \u2014 Plausible"
+        ]
+      },
+      "description": "A silicon-based extremophile drifting through atmospheric layers in the superheated atmosphere of WASP-39 b. At temperatures exceeding 1000K, only the most exotic biochemistries could persist \u2014 this organism thrives on radiation and atmospheric chemistry.",
+      "imageUrl": null
+    }
+  ],
+  "wasp-121-b": [
+    {
+      "name": "Lithogammaplume",
+      "world": "wasp-121-b",
+      "worldName": "WASP-121 b",
+      "biochemistry": "silicon",
+      "energy": "radiation",
+      "complexity": "single-cell",
+      "locomotion": "floating",
+      "senses": "thermosensing",
+      "plausibility": {
+        "score": 53,
+        "label": "Plausible",
+        "reasoning": [
+          "WASP-121 b: JWST-observed exoplanet",
+          "silicon biochemistry in WASP-121 b conditions",
+          "radiation energy source",
+          "Final: 53% \u2014 Plausible"
+        ]
+      },
+      "description": "A silicon-based extremophile drifting through atmospheric layers in the superheated atmosphere of WASP-121 b. At temperatures exceeding 1000K, only the most exotic biochemistries could persist \u2014 this organism thrives on radiation and atmospheric chemistry.",
+      "imageUrl": null
+    }
+  ],
+  "55-cnc-e": [
+    {
+      "name": "Geogammacrest",
+      "world": "55-cnc-e",
+      "worldName": "55 Cancri e",
+      "biochemistry": "silicon",
+      "energy": "radiation",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "thermosensing",
+      "plausibility": {
+        "score": 54,
+        "label": "Plausible",
+        "reasoning": [
+          "55 Cancri e: JWST-observed exoplanet",
+          "silicon biochemistry in 55 Cancri e conditions",
+          "radiation energy source",
+          "Final: 54% \u2014 Plausible"
+        ]
+      },
+      "description": "A silicon-based organism surviving on the molten surface of 55 Cancri e, anchored to stable substrates. Extreme heat favors silicon polymers and radiation harvesting, making this one of the most alien life forms imaginable.",
+      "imageUrl": null
+    },
+    {
+      "name": "Crystothermcoral",
+      "world": "55-cnc-e",
+      "worldName": "55 Cancri e",
+      "biochemistry": "silicon",
+      "energy": "thermal",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "thermosensing",
+      "plausibility": {
+        "score": 49,
+        "label": "Plausible",
+        "reasoning": [
+          "55 Cancri e: JWST-observed exoplanet",
+          "silicon biochemistry in 55 Cancri e conditions",
+          "thermal energy source",
+          "Final: 49% \u2014 Plausible"
+        ]
+      },
+      "description": "A silicon-based organism surviving on the molten surface of 55 Cancri e, anchored to stable substrates. Extreme heat favors silicon polymers and radiation harvesting, making this one of the most alien life forms imaginable.",
+      "imageUrl": null
+    },
+    {
+      "name": "Ferroradipede",
+      "world": "55-cnc-e",
+      "worldName": "55 Cancri e",
+      "biochemistry": "silicon",
+      "energy": "radiation",
+      "complexity": "single-cell",
+      "locomotion": "crawling",
+      "senses": "thermosensing",
+      "plausibility": {
+        "score": 48,
+        "label": "Plausible",
+        "reasoning": [
+          "55 Cancri e: JWST-observed exoplanet",
+          "silicon biochemistry in 55 Cancri e conditions",
+          "radiation energy source",
+          "Final: 48% \u2014 Plausible"
+        ]
+      },
+      "description": "A silicon-based organism surviving on the molten surface of 55 Cancri e, creeping along surfaces. Extreme heat favors silicon polymers and radiation harvesting, making this one of the most alien life forms imaginable.",
+      "imageUrl": null
+    }
+  ],
+  "hd-189733-b": [
+    {
+      "name": "Aquamethowisp",
+      "world": "hd-189733-b",
+      "worldName": "HD 189733 b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "floating",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 58,
+        "label": "Plausible",
+        "reasoning": [
+          "HD 189733 b: JWST-observed exoplanet",
+          "carbon biochemistry in HD 189733 b conditions",
+          "chemosynthesis energy source",
+          "Final: 58% \u2014 Plausible"
+        ]
+      },
+      "description": "A carbon-based extremophile drifting through atmospheric layers in the superheated atmosphere of HD 189733 b. At temperatures exceeding 1000K, only the most exotic biochemistries could persist \u2014 this organism thrives on radiation and atmospheric chemistry.",
+      "imageUrl": null
+    },
+    {
+      "name": "Bioradiwisp",
+      "world": "hd-189733-b",
+      "worldName": "HD 189733 b",
+      "biochemistry": "carbon",
+      "energy": "radiation",
+      "complexity": "single-cell",
+      "locomotion": "floating",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 55,
+        "label": "Plausible",
+        "reasoning": [
+          "HD 189733 b: JWST-observed exoplanet",
+          "carbon biochemistry in HD 189733 b conditions",
+          "radiation energy source",
+          "Final: 55% \u2014 Plausible"
+        ]
+      },
+      "description": "A carbon-based extremophile drifting through atmospheric layers in the superheated atmosphere of HD 189733 b. At temperatures exceeding 1000K, only the most exotic biochemistries could persist \u2014 this organism thrives on radiation and atmospheric chemistry.",
+      "imageUrl": null
+    },
+    {
+      "name": "Silicoventdrift",
+      "world": "hd-189733-b",
+      "worldName": "HD 189733 b",
+      "biochemistry": "silicon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "floating",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 48,
+        "label": "Plausible",
+        "reasoning": [
+          "HD 189733 b: JWST-observed exoplanet",
+          "silicon biochemistry in HD 189733 b conditions",
+          "chemosynthesis energy source",
+          "Final: 48% \u2014 Plausible"
+        ]
+      },
+      "description": "A silicon-based extremophile drifting through atmospheric layers in the superheated atmosphere of HD 189733 b. At temperatures exceeding 1000K, only the most exotic biochemistries could persist \u2014 this organism thrives on radiation and atmospheric chemistry.",
+      "imageUrl": null
+    }
+  ],
+  "lhs-1140-b": [
+    {
+      "name": "Carbochemoroot",
+      "world": "lhs-1140-b",
+      "worldName": "LHS 1140 b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 74,
+        "label": "Highly Plausible",
+        "reasoning": [
+          "LHS 1140 b: JWST-observed exoplanet",
+          "carbon biochemistry in LHS 1140 b conditions",
+          "chemosynthesis energy source",
+          "Final: 74% \u2014 Highly Plausible"
+        ]
+      },
+      "description": "A carbon-based organism adapted to LHS 1140 b, anchored to stable substrates. JWST observations of this world's atmosphere inform which biochemistries and energy sources are scientifically plausible.",
+      "imageUrl": null
+    },
+    {
+      "name": "Protoventpod",
+      "world": "lhs-1140-b",
+      "worldName": "LHS 1140 b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "swimming",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 68,
+        "label": "Highly Plausible",
+        "reasoning": [
+          "LHS 1140 b: JWST-observed exoplanet",
+          "carbon biochemistry in LHS 1140 b conditions",
+          "chemosynthesis energy source",
+          "Final: 68% \u2014 Highly Plausible"
+        ]
+      },
+      "description": "A carbon-based organism adapted to LHS 1140 b, propelling through liquid. JWST observations of this world's atmosphere inform which biochemistries and energy sources are scientifically plausible.",
+      "imageUrl": null
+    },
+    {
+      "name": "Hydrosulfocrawler",
+      "world": "lhs-1140-b",
+      "worldName": "LHS 1140 b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "crawling",
+      "senses": "chemoreception",
+      "plausibility": {
+        "score": 68,
+        "label": "Highly Plausible",
+        "reasoning": [
+          "LHS 1140 b: JWST-observed exoplanet",
+          "carbon biochemistry in LHS 1140 b conditions",
+          "chemosynthesis energy source",
+          "Final: 68% \u2014 Highly Plausible"
+        ]
+      },
+      "description": "A carbon-based organism adapted to LHS 1140 b, creeping along surfaces. JWST observations of this world's atmosphere inform which biochemistries and energy sources are scientifically plausible.",
+      "imageUrl": null
+    }
+  ],
+  "trappist-1-b": [
+    {
+      "name": "Protomethocrest",
+      "world": "trappist-1-b",
+      "worldName": "TRAPPIST-1 b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "thermosensing",
+      "plausibility": {
+        "score": 64,
+        "label": "Plausible",
+        "reasoning": [
+          "TRAPPIST-1 b: JWST-observed exoplanet",
+          "carbon biochemistry in TRAPPIST-1 b conditions",
+          "chemosynthesis energy source",
+          "Final: 64% \u2014 Plausible"
+        ]
+      },
+      "description": "A carbon-based organism on the innermost TRAPPIST-1 world, anchored to stable substrates. Despite intense stellar radiation, subsurface or twilight-zone niches could shelter chemosynthetic life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Carbogammacrest",
+      "world": "trappist-1-b",
+      "worldName": "TRAPPIST-1 b",
+      "biochemistry": "carbon",
+      "energy": "radiation",
+      "complexity": "single-cell",
+      "locomotion": "sessile",
+      "senses": "thermosensing",
+      "plausibility": {
+        "score": 61,
+        "label": "Plausible",
+        "reasoning": [
+          "TRAPPIST-1 b: JWST-observed exoplanet",
+          "carbon biochemistry in TRAPPIST-1 b conditions",
+          "radiation energy source",
+          "Final: 61% \u2014 Plausible"
+        ]
+      },
+      "description": "A carbon-based organism on the innermost TRAPPIST-1 world, anchored to stable substrates. Despite intense stellar radiation, subsurface or twilight-zone niches could shelter chemosynthetic life.",
+      "imageUrl": null
+    },
+    {
+      "name": "Carbochemopede",
+      "world": "trappist-1-b",
+      "worldName": "TRAPPIST-1 b",
+      "biochemistry": "carbon",
+      "energy": "chemosynthesis",
+      "complexity": "single-cell",
+      "locomotion": "crawling",
+      "senses": "thermosensing",
+      "plausibility": {
+        "score": 58,
+        "label": "Plausible",
+        "reasoning": [
+          "TRAPPIST-1 b: JWST-observed exoplanet",
+          "carbon biochemistry in TRAPPIST-1 b conditions",
+          "chemosynthesis energy source",
+          "Final: 58% \u2014 Plausible"
+        ]
+      },
+      "description": "A carbon-based organism on the innermost TRAPPIST-1 world, creeping along surfaces. Despite intense stellar radiation, subsurface or twilight-zone niches could shelter chemosynthetic life.",
+      "imageUrl": null
+    }
+  ]
+}
